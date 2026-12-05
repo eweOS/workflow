@@ -1,0 +1,65 @@
+{
+  "FILENAME": "pipewire-1.6.12-1-riscv64.pkg.tar.zst",
+  "NAME": "pipewire",
+  "BASE": "pipewire",
+  "VERSION": "1.6.12-1",
+  "DESC": "Low-latency audio/video router and processor",
+  "CSIZE": "2705907",
+  "ISIZE": "8317946",
+  "MD5SUM": "551ed42f0f72d0dadfc8c31250d332ff",
+  "SHA256SUM": "35e51bdae7dd70344292f5a7388559feeee3a727f6339e71ef3508fab7f51e81",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCawrZxAAKCRDDWOcNd+r/VCdTAQDmQuLftOZ/6S4qF2FN4ORQ2ficpUpspRZnf5xyzLeMCgEA0bId+7VYR25Bi2fxWJFFVD1BbcLhg/EUdrQTsQ4R6Qk=",
+  "URL": "https://pipewire.org",
+  "LICENSE": [
+    "MIT",
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1795873062",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "libpipewire=:1.6.12-1",
+    "alsa-lib",
+    "dbus",
+    "ffmpeg",
+    "fftw",
+    "glib",
+    "libebur128",
+    "libpulse",
+    "libsndfile",
+    "libudev",
+    "libusb",
+    "fdk-aac",
+    "libopus"
+  ],
+  "OPTDEPENDS": [
+    "gst-plugin-pipewire: GStreamer plugin"
+  ],
+  "MAKEDEPENDS": [
+    "alsa-lib",
+    "bluez",
+    "bluez-libs",
+    "dbus",
+    "doxygen",
+    "ffmpeg",
+    "glib",
+    "gstreamer-devel",
+    "libebur128",
+    "libpulse",
+    "libsndfile",
+    "libudev",
+    "libusb",
+    "linux-headers",
+    "meson",
+    "fftw",
+    "fdk-aac",
+    "libopus",
+    "sbc",
+    "libfreeaptx"
+  ],
+  "CHECKDEPENDS": [
+    "desktop-file-utils",
+    "openal"
+  ],
+  "REPO": "main"
+}

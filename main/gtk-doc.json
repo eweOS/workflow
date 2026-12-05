@@ -1,0 +1,41 @@
+{
+  "FILENAME": "gtk-doc-1.37.1-1-any.pkg.tar.zst",
+  "NAME": "gtk-doc",
+  "BASE": "gtk-doc",
+  "VERSION": "1.37.1-1",
+  "DESC": "Documentation tool for public library API",
+  "CSIZE": "527502",
+  "ISIZE": "3723848",
+  "MD5SUM": "7ac2306cdd0d3c7e8039ebabf534dd8a",
+  "SHA256SUM": "21736aa355d7f0bd904df94c6c03d4b44d938f34560a4443af2af070c2868b38",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxJtWQAKCRDDWOcNd+r/VHWjAPwIitPCfREa6lShTD1FeVdbtaLJzkc4NmoBkgJuX0AKwQD+Ngvb3Xq+F5M5qcZPWJhKfdN4yYPGsnnsZOGRPvKwNQg=",
+  "URL": "https://www.gtk.org/gtk-doc/",
+  "LICENSE": [
+    "GFDL-1.1-or-later",
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1796369711",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "docbook-xml",
+    "docbook-xsl",
+    "glib2",
+    "glib2-docs",
+    "python-lxml",
+    "python-pygments"
+  ],
+  "OPTDEPENDS": [
+    "dblatex: PDF support"
+  ],
+  "MAKEDEPENDS": [
+    "yelp-tools",
+    "git",
+    "meson"
+  ],
+  "CHECKDEPENDS": [
+    "gtk3",
+    "python-parameterized"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,49 @@
+{
+  "FILENAME": "glib-2.90.2-1-riscv64.pkg.tar.zst",
+  "NAME": "glib",
+  "BASE": "glib",
+  "VERSION": "2.90.2-1",
+  "DESC": "Low-level core library that forms the basis for projects such as GTK+ and GNOME",
+  "CSIZE": "5625633",
+  "ISIZE": "30816745",
+  "MD5SUM": "90aac813f8328aeeea7a69b60c870317",
+  "SHA256SUM": "2092784679f72ba2cca9b32be572a3ce8dcddd7ba77b44f96e172c9194ef83b2",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCawrYCwAKCRDDWOcNd+r/VAUcAQD6Jiv418ENZsN9bhpJZvkuGEX7rdDu3fwys78/7kSYmwEA/IbQmVd2UlQ1cmeyybdZ/8b9f0Kvp4B1SQ/AiQFkxQ8=",
+  "URL": "https://wiki.gnome.org/Projects/GLib",
+  "LICENSE": [
+    "LGPL"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1795871920",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "pcre2",
+    "libffi",
+    "util-linux-libs",
+    "zlib"
+  ],
+  "PROVIDES": [
+    "libglib-2.0.so",
+    "libgio-2.0.so",
+    "libgirepository-2.0.so",
+    "libgmodule-2.0.so",
+    "libgobject-2.0.so",
+    "libgthread-2.0.so",
+    "glib2"
+  ],
+  "MAKEDEPENDS": [
+    "gettext",
+    "python",
+    "libelf",
+    "util-linux",
+    "meson",
+    "dbus",
+    "gi-docgen",
+    "python-packaging",
+    "python-docutils",
+    "gobject-introspection",
+    "libffi-static",
+    "pcre2-static"
+  ],
+  "REPO": "main"
+}
