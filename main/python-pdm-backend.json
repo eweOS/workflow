@@ -1,0 +1,39 @@
+{
+  "FILENAME": "python-pdm-backend-2.5.0-1-any.pkg.tar.zst",
+  "NAME": "python-pdm-backend",
+  "BASE": "python-pdm-backend",
+  "VERSION": "2.5.0-1",
+  "DESC": "Build backend used by PDM that supports latest packaging standard",
+  "CSIZE": "474305",
+  "ISIZE": "2274750",
+  "MD5SUM": "6f52c0e9f3f76b073ebf613179f13191",
+  "SHA256SUM": "8caa5a2e0986c036fdba94815a71e825edd993e52f2539fe1f1649479b68db85",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw/VigAKCRDDWOcNd+r/VHU5AQDTObBG1k3AQ8WMzBG0opukEYBhmF+c4dwBsXDbr2BcZQEAy8/fiIQ4BiDNH0X18A2RxLFUoccHyVfkOq2Ts/4HzAI=",
+  "URL": "https://backend.pdm-project.org/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1796199782",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "python",
+    "python-packaging",
+    "python-editables",
+    "python-tomli-w",
+    "python-pyproject-metadata"
+  ],
+  "MAKEDEPENDS": [
+    "python-build",
+    "python-installer",
+    "python-setuptools",
+    "python-wheel"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest",
+    "git",
+    "mercurial",
+    "python-setuptools"
+  ],
+  "REPO": "main"
+}

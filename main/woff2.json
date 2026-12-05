@@ -1,0 +1,33 @@
+{
+  "FILENAME": "woff2-1.0.3-1-loongarch64.pkg.tar.zst",
+  "NAME": "woff2",
+  "BASE": "woff2",
+  "VERSION": "1.0.3-1",
+  "DESC": "Web Open Font Format 2 reference implementation",
+  "CSIZE": "61830",
+  "ISIZE": "157472",
+  "MD5SUM": "982c099861806288ad238c81e725059b",
+  "SHA256SUM": "10ad4982ce00e9b0e43fd8dc7b5d751ccec4e4b9e6de116c4702119a961b30f1",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxJr6AAKCRDDWOcNd+r/VAVrAQDzOsSx6Pq2psDk2JjgwKEDn0bn2kfYHpvlzeBcj8cW6AEAkGQbH9Nf1Gvwf07Em1+T3gd2fyWvDVd3lsDjLY8XPAo=",
+  "URL": "https://github.com/google/woff2",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796369389",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "brotli"
+  ],
+  "PROVIDES": [
+    "libwoff2common.so",
+    "libwoff2dec.so",
+    "libwoff2enc.so"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "cmake",
+    "ninja"
+  ],
+  "REPO": "main"
+}
