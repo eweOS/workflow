@@ -1,0 +1,37 @@
+{
+  "FILENAME": "python-gobject-3.58.1-1-aarch64.pkg.tar.zst",
+  "NAME": "python-gobject",
+  "BASE": "python-gobject",
+  "VERSION": "3.58.1-1",
+  "DESC": "Python bindings for GLib/GObject/GIO/GTK",
+  "CSIZE": "352605",
+  "ISIZE": "1515548",
+  "MD5SUM": "6000c121881dddef8f2fcedd8821e601",
+  "SHA256SUM": "6704626542d1f7a5e9839b2d67d77e928b671d3c60c00a4f8347cd0204e85407",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw/a4QAKCRDDWOcNd+r/VLP9AP9nhy9fCuDqsZzIdlKcS6yle8R8DMIvKYdeFswLLSuhrQEAt4YZ2Jirk74DDPGmBtciOvGHq7fnyQ1DfqsD+eO0RQg=",
+  "URL": "https://pygobject.gnome.org/",
+  "LICENSE": [
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796201159",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "gobject-introspection-runtime",
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "cairo: Cairo bindings"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "gobject-introspection",
+    "meson",
+    "python-cairo",
+    "python-setuptools"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest"
+  ],
+  "REPO": "main"
+}

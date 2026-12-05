@@ -1,0 +1,45 @@
+{
+  "FILENAME": "rust-1.100.0-2-aarch64.pkg.tar.zst",
+  "NAME": "rust",
+  "BASE": "rust",
+  "VERSION": "1.100.0-2",
+  "DESC": "Systems programming language focused on safety, speed and concurrency",
+  "CSIZE": "99247850",
+  "ISIZE": "295019200",
+  "MD5SUM": "d58c99b3c37e420819dd21df9eeac2cd",
+  "SHA256SUM": "b821040d799843d694f15f5ba2d4f72590f4d1d68e99a4a0c50d12d35218c352",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxM6zQAKCRDDWOcNd+r/VIi9AQCXbhC6soPf2lvDB5J+d+4jnhP3YBbSOUcLkNj5XnUNYAD+NsqnBTqpbwAox83sgi2djs5KTSq3LgBDVWKPQD9NzAo=",
+  "URL": "https://www.rust-lang.org/",
+  "LICENSE": [
+    "MIT OR Apache-2.0"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796420082",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl",
+    "llvm-libs",
+    "llvm",
+    "curl",
+    "libssh2",
+    "openssl",
+    "sqlite",
+    "libgit2"
+  ],
+  "PROVIDES": [
+    "cargo",
+    "rustfmt",
+    "rustdoc"
+  ],
+  "MAKEDEPENDS": [
+    "rust",
+    "llvm-devel",
+    "libffi",
+    "perl",
+    "python",
+    "cmake",
+    "ninja",
+    "musl-static"
+  ],
+  "REPO": "main"
+}
