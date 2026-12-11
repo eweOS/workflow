@@ -65,7 +65,7 @@ jobs:
           bash -c "
           pacman -Syu --noconfirm &&
           pacman -Sy --noconfirm namcap &&
-          namcap -e splitpkgmakedeps ./PKGBUILD 2>&1 | tee namcap.log &&
+          namcap ./PKGBUILD 2>&1 | tee namcap.log &&
           grep '' namcap.log  || echo namcap check successful, no error reported > namcap.log  &&
           set -euo pipefail &&
           ! grep -q ' E: ' namcap.log
@@ -461,7 +461,7 @@ jobs:
           pacman -Syu --noconfirm &&
           pacman -Sy --noconfirm namcap &&
           (pacman -U --noconfirm ./packages/*.pkg.* || echo pacman E: failed to install package > namcap.log) &&
-          namcap -e elfgnurelro,elfnoshstk,sodepends,shebangdepends ./packages/*.pkg.* 2>&1 | tee -a namcap.log &&
+          namcap ./packages/*.pkg.* 2>&1 | tee -a namcap.log &&
           (grep '' namcap.log  || echo namcap check successful, no error reported > namcap.log)  &&
           set -euo pipefail &&
           ! grep -q ' E: ' namcap.log
