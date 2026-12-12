@@ -1,0 +1,32 @@
+{
+  "FILENAME": "libsrtp-2.8.3-1-x86_64.pkg.tar.zst",
+  "NAME": "libsrtp",
+  "BASE": "libsrtp",
+  "VERSION": "2.8.3-1",
+  "DESC": "Library for SRTP (Secure Realtime Transport Protocol)",
+  "CSIZE": "52589",
+  "ISIZE": "165169",
+  "MD5SUM": "0b87ef4ec4d9621d508792ff8854e963",
+  "SHA256SUM": "777acd2491070293acb22ccc55ef620ba8c02fadabee76cbae34ea97722cd31d",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxfUBwAKCRDDWOcNd+r/VIkXAQDGchYf0+oTogeKR+g/LrrfrTZGkGb2sZwezY1MOOU3fAD/bBHSJD0aSt1HJ3lvtCnzyhuhNX/CSeRjuWZf4Xd0vgQ=",
+  "URL": "https://github.com/cisco/libsrtp",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796723708",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "musl",
+    "nss",
+    "libpcap"
+  ],
+  "PROVIDES": [
+    "libsrtp2.so"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "samurai"
+  ],
+  "REPO": "main"
+}
