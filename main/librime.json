@@ -1,0 +1,39 @@
+{
+  "FILENAME": "librime-1.18.0-1-riscv64.pkg.tar.zst",
+  "NAME": "librime",
+  "BASE": "librime",
+  "VERSION": "1.18.0-1",
+  "DESC": "Rime Input Method Engine",
+  "CSIZE": "811735",
+  "ISIZE": "2492849",
+  "MD5SUM": "6dc78c24f796b75b4dfaa84a47857691",
+  "SHA256SUM": "e9bf2935eeb6dfb2d72cfba0f20a48e91357a736700292f416f43d064c3020a4",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxoUKAAKCRDDWOcNd+r/VOOHAQCqcpGQ4yBz2Xd5y0jg+Ebp6WIGmdz6WV9RfDn2xeajmQEAmRuCgEhnd/ijoI3Xbie8HsEZxxv4xV2e4m5+rDSITgw=",
+  "URL": "https://rime.im",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796870336",
+  "PACKAGER": "visionfive2-3 <abuild@visionfive2-3>",
+  "DEPENDS": [
+    "boost-libs",
+    "leveldb",
+    "libmarisa",
+    "llvm-libs",
+    "musl",
+    "opencc",
+    "yaml-cpp"
+  ],
+  "PROVIDES": [
+    "librime.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "boost",
+    "doxygen",
+    "googletest",
+    "ninja"
+  ],
+  "REPO": "main"
+}

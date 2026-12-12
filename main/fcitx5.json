@@ -1,0 +1,47 @@
+{
+  "FILENAME": "fcitx5-5.1.24-1-riscv64.pkg.tar.zst",
+  "NAME": "fcitx5",
+  "BASE": "fcitx5",
+  "VERSION": "5.1.24-1",
+  "DESC": "Next generation of fcitx",
+  "GROUPS": [
+    "fcitx5-im"
+  ],
+  "CSIZE": "9577195",
+  "ISIZE": "18410416",
+  "MD5SUM": "1fca352bb2adf54bb69b4fb608b6290b",
+  "SHA256SUM": "16d5342578e9f5383e423e5075aea1cc887e836bd0d9cb2beaec9b4afd530649",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCawrfbAAKCRDDWOcNd+r/VAduAP0erkCjzXixNDcnTYsjaR/Qo5hbCD9IYvUCF7yt6C2yVgD/Usr6ty07/GWhIY0n+qE1u1r3GdRg0XtbrqEpgkpqRAA=",
+  "URL": "https://github.com/fcitx/fcitx5",
+  "LICENSE": [
+    "LGPL-2.1-or-later AND Unicode-DFS-2016"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1795873470",
+  "PACKAGER": "visionfive2-3 <abuild@visionfive2-3>",
+  "DEPENDS": [
+    "cairo",
+    "dbus",
+    "iso-codes",
+    "libuv",
+    "libxkbcommon",
+    "pango",
+    "wayland",
+    "gdk-pixbuf",
+    "librsvg"
+  ],
+  "PROVIDES": [
+    "fcitx"
+  ],
+  "MAKEDEPENDS": [
+    "ninja",
+    "wayland-protocols",
+    "fmt",
+    "extra-cmake-modules",
+    "zstd",
+    "linux-headers",
+    "nlohmann-json",
+    "plasma-wayland-protocols"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,39 @@
+{
+  "FILENAME": "libical-4.0.9-1-riscv64.pkg.tar.zst",
+  "NAME": "libical",
+  "BASE": "libical",
+  "VERSION": "4.0.9-1",
+  "DESC": "Implementation of iCalendar protocols and data formats",
+  "CSIZE": "2657044",
+  "ISIZE": "37082191",
+  "MD5SUM": "d42190015b9df779e29547dea329a00b",
+  "SHA256SUM": "5ffe31fc3a0fe8a38cf676647e7e6b0504f76a32550b8c32a92dd44e6cd1d98c",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxfVMQAKCRDDWOcNd+r/VOi4AQCokL2ug7ne/zhRQ8I7D/xtRUW/CHMp0vpgN8xSByI6AAEA4n+FmspKvw39DdvI58+EHRI1A1yZ+3bo1r1Kp5lbMg8=",
+  "URL": "https://github.com/libical/libical",
+  "LICENSE": [
+    "MPL-2.0 OR LGPL-2.1-only"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796723759",
+  "PACKAGER": "visionfive2-3 <abuild@visionfive2-3>",
+  "DEPENDS": [
+    "glib2",
+    "icu",
+    "libxml2"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "git",
+    "gobject-introspection",
+    "gi-docgen",
+    "doxygen",
+    "gtk-doc",
+    "ninja",
+    "vala"
+  ],
+  "CHECKDEPENDS": [
+    "python-gobject",
+    "tzdata"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,45 @@
+{
+  "FILENAME": "rust-1.100.0-2-riscv64.pkg.tar.zst",
+  "NAME": "rust",
+  "BASE": "rust",
+  "VERSION": "1.100.0-2",
+  "DESC": "Systems programming language focused on safety, speed and concurrency",
+  "CSIZE": "98790883",
+  "ISIZE": "274646492",
+  "MD5SUM": "bc5e551830817e97501217adb05e613c",
+  "SHA256SUM": "12a38d769c903ff662d500ca738dbbc1c67a5a53c686aaa8c7246a9ef2a9c234",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxN5sAAKCRDDWOcNd+r/VKNHAP47p5WxDq66d/cC8GDnsSRDxUX3+nid/Z2I/FVilFx0+AEAxSEHeslmKDjRh32fKY69lF9I4pTFzMcOICihZwGJOQk=",
+  "URL": "https://www.rust-lang.org/",
+  "LICENSE": [
+    "MIT OR Apache-2.0"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796428605",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "musl",
+    "llvm-libs",
+    "llvm",
+    "curl",
+    "libssh2",
+    "openssl",
+    "sqlite",
+    "libgit2"
+  ],
+  "PROVIDES": [
+    "cargo",
+    "rustfmt",
+    "rustdoc"
+  ],
+  "MAKEDEPENDS": [
+    "rust",
+    "llvm-devel",
+    "libffi",
+    "perl",
+    "python",
+    "cmake",
+    "ninja",
+    "musl-static"
+  ],
+  "REPO": "main"
+}

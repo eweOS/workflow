@@ -1,0 +1,37 @@
+{
+  "FILENAME": "mpg123-1.34.1-1-riscv64.pkg.tar.zst",
+  "NAME": "mpg123",
+  "BASE": "mpg123",
+  "VERSION": "1.34.1-1",
+  "DESC": "Console based real time MPEG Audio Player for Layer 1, 2 and 3",
+  "CSIZE": "360319",
+  "ISIZE": "799329",
+  "MD5SUM": "fb53eeca7bac1c9c20d52f936902c76d",
+  "SHA256SUM": "77ddef4f5c6c975babe1a1122c82bb406b4320d7feb647d9c45ee41201184587",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxfUHAAKCRDDWOcNd+r/VFrMAP48WCAGIIcVUpcrp5ne9P4ufoaPP5dwIl20wbbMmBcySwD+Jq2lF25r3AJMTFWJdLBIMKPYpiYOqMgpNPKAwTa7TQo=",
+  "URL": "https://mpg123.de/",
+  "LICENSE": [
+    "LGPL2.1"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796723693",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "alsa-lib"
+  ],
+  "PROVIDES": [
+    "libmpg123.so",
+    "libout123.so",
+    "libsyn123.so"
+  ],
+  "OPTDEPENDS": [
+    "sdl2: for sdl audio support",
+    "libpulse: for pulse audio support",
+    "perl: for conplay"
+  ],
+  "MAKEDEPENDS": [
+    "sdl2",
+    "libpulse"
+  ],
+  "REPO": "main"
+}

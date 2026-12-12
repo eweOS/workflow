@@ -1,0 +1,28 @@
+{
+  "FILENAME": "limine-12.11.3-1-riscv64.pkg.tar.zst",
+  "NAME": "limine",
+  "BASE": "limine",
+  "VERSION": "12.11.3-1",
+  "DESC": "An advanced, portable, multiprotocol bootloader",
+  "CSIZE": "211790",
+  "ISIZE": "2509180",
+  "MD5SUM": "24784c889288b762ae90b75a15ea8ebd",
+  "SHA256SUM": "feaf44fd5b53dd835ea82fb2ae94fe3dc73886f743dde948291fa90f488f41fa",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCawzjcgAKCRDDWOcNd+r/VEi3AP9RzdUAX9BDB6Mkb1/aXNfl/ajsYW2mf3JyeU2iuM7ouQEA9Rxn4BlqYjqNpXLn4aWQlt8UQqmFTlDtqUbxcQmI9g4=",
+  "URL": "https://limine-bootloader.org/",
+  "LICENSE": [
+    "BSD-2-Clause"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796006867",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "OPTDEPENDS": [
+    "efibootmgr: efi entries managing for limine-install"
+  ],
+  "MAKEDEPENDS": [
+    "nasm",
+    "lld",
+    "mtools"
+  ],
+  "REPO": "main"
+}

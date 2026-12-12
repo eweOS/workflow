@@ -1,0 +1,39 @@
+{
+  "FILENAME": "ttf-noto-base-variable-2026.12.01-1-any.pkg.tar.zst",
+  "NAME": "ttf-noto-base-variable",
+  "BASE": "font-noto",
+  "VERSION": "2026.12.01-1",
+  "DESC": "Google Noto TTF fonts (Base) - variable",
+  "CSIZE": "6243",
+  "ISIZE": "11357",
+  "MD5SUM": "7f68233cf11e95a3617b5696ab3f3ce9",
+  "SHA256SUM": "ba3e9b5528eabf8eface740df2b2d9567b5080ce2e64df152a566a18c7f45da0",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw6G4AAKCRDDWOcNd+r/VDZ6AP9biP1ey58Z/WWAnR6gMnE/PbFIFrJAzoof5VWQAz60qwD/dma3GFzJP5SBlPhiQB+WJGuA3njbYhzuYbmsR4JiEAE=",
+  "URL": "https://fonts.google.com/noto",
+  "LICENSE": [
+    "custom:SIL"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1796113960",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "ttf-noto-sans-variable",
+    "ttf-noto-sans-mono-variable",
+    "ttf-noto-serif-variable"
+  ],
+  "CONFLICTS": [
+    "ttf-noto-base"
+  ],
+  "PROVIDES": [
+    "font-base",
+    "font-noto-base",
+    "ttf-noto-base"
+  ],
+  "OPTDEPENDS": [
+    "font-noto-extra: additional characters"
+  ],
+  "MAKEDEPENDS": [
+    "git"
+  ],
+  "REPO": "main"
+}

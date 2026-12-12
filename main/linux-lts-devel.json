@@ -1,0 +1,35 @@
+{
+  "FILENAME": "linux-lts-devel-6.18.67-1-riscv64.pkg.tar.zst",
+  "NAME": "linux-lts-devel",
+  "BASE": "linux-lts",
+  "VERSION": "6.18.67-1",
+  "DESC": "Headers and scripts for building modules for the Linux LTS kernel",
+  "CSIZE": "34747343",
+  "ISIZE": "187607483",
+  "MD5SUM": "1ba8b4419b18ec7559c1937a374ca933",
+  "SHA256SUM": "5423ff172a689bd9d1504a299e42383f3c0855f68949c28a677f3796cef98b31",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxjH5wAKCRDDWOcNd+r/VIu6AP4gQUqrWR47tIjz6fPxf2wI6DuJ/dnfCL++aIFaHjYH2gD+MdDXePJrxoVmfLe17vY8BqrbnJvOzZlY5J+wbDv3eA4=",
+  "URL": "http://www.kernel.org",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796783944",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "pahole"
+  ],
+  "MAKEDEPENDS": [
+    "bison",
+    "flex",
+    "perl",
+    "python",
+    "libelf",
+    "linux-headers",
+    "rsync",
+    "lld",
+    "git",
+    "pahole"
+  ],
+  "REPO": "main"
+}
