@@ -1,0 +1,39 @@
+{
+  "FILENAME": "librime-1.18.0-1-loongarch64.pkg.tar.zst",
+  "NAME": "librime",
+  "BASE": "librime",
+  "VERSION": "1.18.0-1",
+  "DESC": "Rime Input Method Engine",
+  "CSIZE": "800353",
+  "ISIZE": "2837585",
+  "MD5SUM": "a8c5bf3379df2b50c2e2ef0744bdd7a4",
+  "SHA256SUM": "40e625a950156fa4db895bada91d82d783a45c697b74d9628dbb1d36921ec256",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxoQrAAKCRDDWOcNd+r/VGNJAQCFYn3gJokEueXSEcGMKbtFI/JNCSM65WPEnBRf3SsrrQEAg5DWZ0ccQ8YF7qLxbW59znFcfXJFQNw1hYpGyOT0mQQ=",
+  "URL": "https://rime.im",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796870200",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "boost-libs",
+    "leveldb",
+    "libmarisa",
+    "llvm-libs",
+    "musl",
+    "opencc",
+    "yaml-cpp"
+  ],
+  "PROVIDES": [
+    "librime.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "boost",
+    "doxygen",
+    "googletest",
+    "ninja"
+  ],
+  "REPO": "main"
+}

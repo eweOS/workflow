@@ -1,0 +1,45 @@
+{
+  "FILENAME": "cups-2.4.21-1-loongarch64.pkg.tar.zst",
+  "NAME": "cups",
+  "BASE": "cups",
+  "VERSION": "2.4.21-1",
+  "DESC": "OpenPrinting CUPS - daemon package",
+  "CSIZE": "5654298",
+  "ISIZE": "13067156",
+  "MD5SUM": "a35e4602adb65749d9200476fe4e7d0f",
+  "SHA256SUM": "b480eec507ed6e7de051640e32ea44e3774d882db4fe07f6ae60e23003ddebd3",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxizlgAKCRDDWOcNd+r/VIP6AQDuYFMrvU/DNRgjgrJW5sCgt8k82yCVA1i+u+kt7DUaNgEA7jWdqBBVMunSVlCTAxvRAgxtrOONMW+SSa/SxIuIIwc=",
+  "URL": "https://openprinting.github.io/cups/",
+  "LICENSE": [
+    "Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796780944",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "acl",
+    "pam",
+    "libcups>=2.4.21",
+    "cups-filters",
+    "dbus",
+    "libpaper",
+    "hicolor-icon-theme",
+    "openssl"
+  ],
+  "OPTDEPENDS": [
+    "cups-browsed: to browse the network for remote CUPS queues and IPP network printers",
+    "libusb: for usb printer backend",
+    "ipp-usb: allows to send HTTP requests via a USB connection on devices without Ethernet or WiFi connections",
+    "xdg-utils: xdg .desktop file support",
+    "colord: for ICC color profile support",
+    "logrotate: for logfile rotation support"
+  ],
+  "MAKEDEPENDS": [
+    "acl",
+    "pam",
+    "libusb",
+    "libpaper",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

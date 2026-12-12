@@ -1,0 +1,35 @@
+{
+  "FILENAME": "linux-lts-devel-6.18.67-1-loongarch64.pkg.tar.zst",
+  "NAME": "linux-lts-devel",
+  "BASE": "linux-lts",
+  "VERSION": "6.18.67-1",
+  "DESC": "Headers and scripts for building modules for the Linux LTS kernel",
+  "CSIZE": "33881111",
+  "ISIZE": "117151261",
+  "MD5SUM": "630b579a7e3b412e38371e08df174a4b",
+  "SHA256SUM": "bc4ff9425e448983028b73919b042e7e3a718823ab07e5614b2c7060c29ead1f",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxjKYQAKCRDDWOcNd+r/VHTcAP9pPYB5YF+QUnDJ9yPtVc+Z3aZ6RqJONoAJ9yHTwV+ahgD/Txzs8+3KphToI3j/HYmMAmUuQQwo72vea+cE2CT1GwQ=",
+  "URL": "http://www.kernel.org",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796783246",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "pahole"
+  ],
+  "MAKEDEPENDS": [
+    "bison",
+    "flex",
+    "perl",
+    "python",
+    "libelf",
+    "linux-headers",
+    "rsync",
+    "lld",
+    "git",
+    "pahole"
+  ],
+  "REPO": "main"
+}

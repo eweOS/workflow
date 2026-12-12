@@ -1,0 +1,33 @@
+{
+  "FILENAME": "libcap-ng-1.0-1-loongarch64.pkg.tar.zst",
+  "NAME": "libcap-ng",
+  "BASE": "libcap-ng",
+  "VERSION": "1.0-1",
+  "DESC": "Library for programming Linux capabilities",
+  "CSIZE": "73922",
+  "ISIZE": "132838",
+  "MD5SUM": "b7f79eebdb8c4c3c68af04dad422d564",
+  "SHA256SUM": "6ef219852ab0606a26c47dac2530ff94b368a7e784f9e3f08eba9bb2cc3e7dec",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxI38QAKCRDDWOcNd+r/VLveAQDYpTPjDBdOrgmLWqVbFJwcVNe7N1nXgRCumz2IWGx/1AD9H53OPJLZRf2OLIZrNYfMagVC30tSgmxOsZE3s7Y37wI=",
+  "URL": "https://github.com/stevegrubb/libcap-ng",
+  "LICENSE": [
+    "GPL-2.0-or-later",
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796356074",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libcap-ng.so",
+    "libdrop_ambient.so"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "swig",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

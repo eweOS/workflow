@@ -1,0 +1,45 @@
+{
+  "FILENAME": "gjs-1.90.2-1-loongarch64.pkg.tar.zst",
+  "NAME": "gjs",
+  "BASE": "gjs",
+  "VERSION": "1.90.2-1",
+  "DESC": "Javascript Bindings for GNOME",
+  "CSIZE": "556925",
+  "ISIZE": "2072180",
+  "MD5SUM": "73e8002c04632705e18a6901c022f800",
+  "SHA256SUM": "c4d3b325e64a7db2a5d2d4bbdecf48ff96370fc329632c13711c3eafc1a45e97",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCawzjVgAKCRDDWOcNd+r/VGOXAQCNk+M+bqbsy2ZJ5vBRtbml5M+tYg+z+Cc4mJRA+UzpRAD/cxNbFXa9RoBreknjDhTBoSw6n89HYXWOge3oGjQpVgc=",
+  "URL": "https://wiki.gnome.org/Projects/Gjs",
+  "LICENSE": [
+    "LGPL-2.0-or-later"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796006836",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "cairo",
+    "dconf",
+    "glib2",
+    "gobject-introspection-runtime",
+    "js140",
+    "libffi",
+    "libgirepository",
+    "readline",
+    "libreadline.so"
+  ],
+  "PROVIDES": [
+    "libgjs.so"
+  ],
+  "MAKEDEPENDS": [
+    "dbus",
+    "git",
+    "gobject-introspection",
+    "meson"
+  ],
+  "CHECKDEPENDS": [
+    "gtk3",
+    "gtk4",
+    "weston"
+  ],
+  "REPO": "main"
+}
