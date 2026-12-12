@@ -1,0 +1,39 @@
+{
+  "FILENAME": "librime-1.18.0-1-aarch64.pkg.tar.zst",
+  "NAME": "librime",
+  "BASE": "librime",
+  "VERSION": "1.18.0-1",
+  "DESC": "Rime Input Method Engine",
+  "CSIZE": "721068",
+  "ISIZE": "2060457",
+  "MD5SUM": "74a40c66d97b52ac245c0f3cbd7d3a50",
+  "SHA256SUM": "eddb8f22301c8c87ee7980dc6051aef0d127848626a1a2a65460cbf111b845cc",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxoRKQAKCRDDWOcNd+r/VHu/AQC7pzpsBjHubqZ450fcH1zEK6BcUEJvh3N5j/mShUFRawEAnz1th5HUZ8U38H6fudnnZhABpbJvSMZezDGVH7QrsAE=",
+  "URL": "https://rime.im",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796870380",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "boost-libs",
+    "leveldb",
+    "libmarisa",
+    "llvm-libs",
+    "musl",
+    "opencc",
+    "yaml-cpp"
+  ],
+  "PROVIDES": [
+    "librime.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "boost",
+    "doxygen",
+    "googletest",
+    "ninja"
+  ],
+  "REPO": "main"
+}

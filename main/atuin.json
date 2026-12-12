@@ -1,0 +1,37 @@
+{
+  "FILENAME": "atuin-18.25.1-2-aarch64.pkg.tar.zst",
+  "NAME": "atuin",
+  "BASE": "atuin",
+  "VERSION": "18.25.1-2",
+  "DESC": "Magical shell history",
+  "CSIZE": "22023633",
+  "ISIZE": "60102343",
+  "MD5SUM": "effb9a987615a412b20c4dae985bb2b3",
+  "SHA256SUM": "cdd0c38b3c72a899020e9b94b18ac5b99c7d33ddeab87220bc9aeb350b6ff9a1",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxqG0AAKCRDDWOcNd+r/VH5OAPwMvzfkdUo46YIki4JJA4ZeVj9u77+ktJoV4BrJPy6xZwD9EpiT61FVbfFoZNRZo5LZ2EUhSomGx2vOVlBONaed2Ao=",
+  "URL": "https://atuin.sh",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796898742",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl",
+    "llvm-libs",
+    "sqlite",
+    "openssl",
+    "zstd"
+  ],
+  "OPTDEPENDS": [
+    "blesh: bash integration"
+  ],
+  "MAKEDEPENDS": [
+    "rust"
+  ],
+  "CHECKDEPENDS": [
+    "git",
+    "tzdata"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,47 @@
+{
+  "FILENAME": "prismlauncher-12.0.0-1-aarch64.pkg.tar.zst",
+  "NAME": "prismlauncher",
+  "BASE": "prismlauncher",
+  "VERSION": "12.0.0-1",
+  "DESC": "Minecraft launcher with ability to manage multiple instances.",
+  "CSIZE": "5286223",
+  "ISIZE": "14491685",
+  "MD5SUM": "dd2d73a27711c14a3138c1ac6d4e543d",
+  "SHA256SUM": "d5ead06515365a8b222df441a91d6d455b4a329cade64839e9c96e27ad84f025",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxJtWgAKCRDDWOcNd+r/VN7cAP4+U9TuhyU3RUS/vQnrAa/0pxAtp7OV6nGwF0PCvDVojQEAn8DAL/8ZPsO3qbpugO6CubYb8SBqdZ7ZuTc4W2E9EAs=",
+  "URL": "https://prismlauncher.org",
+  "LICENSE": [
+    "GPL-3.0-only AND LGPL-3.0-or-later AND LGPL-2.0-or-later AND Apache-2.0 AND MIT AND LicenseRef-Batch AND OFL-1.1"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796369495",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "java-runtime",
+    "qt6-base",
+    "qt6-svg",
+    "qt6-imageformats",
+    "qt6-networkauth",
+    "qt6-5compat",
+    "zlib",
+    "hicolor-icon-theme",
+    "tomlplusplus",
+    "cmark",
+    "qrencode"
+  ],
+  "OPTDEPENDS": [
+    "glfw: to use system GLFW libraries",
+    "openal: to use system OpenAL libraries",
+    "visualvm: Profiling support"
+  ],
+  "MAKEDEPENDS": [
+    "java-environment=25",
+    "cmake",
+    "extra-cmake-modules",
+    "git",
+    "scdoc",
+    "linux-headers",
+    "gamemode"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,32 @@
+{
+  "FILENAME": "libsrtp-2.8.3-1-aarch64.pkg.tar.zst",
+  "NAME": "libsrtp",
+  "BASE": "libsrtp",
+  "VERSION": "2.8.3-1",
+  "DESC": "Library for SRTP (Secure Realtime Transport Protocol)",
+  "CSIZE": "52411",
+  "ISIZE": "166041",
+  "MD5SUM": "2a654134cdbdf8e84cb3718806a2c8b0",
+  "SHA256SUM": "e8b7415e8433f71db138ef4a999e9e9c5fd572dcfb16c86a2bb1ba5ab5ffe5df",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxfVrgAKCRDDWOcNd+r/VGS2AQDEg3TxHwW5yO6tWYMRqquAnF/pP0UZUuEW6E7xsp8gZQD/WXgaVMCTVOP5gqjFECD0ykxrLaxcwig07L0+7fTkdQk=",
+  "URL": "https://github.com/cisco/libsrtp",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796724133",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl",
+    "nss",
+    "libpcap"
+  ],
+  "PROVIDES": [
+    "libsrtp2.so"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "samurai"
+  ],
+  "REPO": "main"
+}
