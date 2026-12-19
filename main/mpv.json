@@ -1,0 +1,57 @@
+{
+  "FILENAME": "mpv-0.42.0-1-riscv64.pkg.tar.zst",
+  "NAME": "mpv",
+  "BASE": "mpv",
+  "VERSION": "0.42.0-1",
+  "DESC": "a free, open source, and cross-platform media player",
+  "CSIZE": "1885369",
+  "ISIZE": "4180555",
+  "MD5SUM": "da24908d8631406c3f29af7241b6a196",
+  "SHA256SUM": "cb02059caf289d79ea0d697ddd3347f09d5913d162e3d5d6e40e4b3651ddcfd9",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw/2lAAKCRDDWOcNd+r/VEStAQD6SJR9gzL/qjSbvFL5/yPS6vmRCxy7up/2HlYK0Q6M3QEApL5OuUh1O63lrRkjMlufPzwYWRHNj+qaCyZ58mrbXgM=",
+  "URL": "https://mpv.io/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796208176",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "alsa-lib",
+    "wayland",
+    "zlib",
+    "ffmpeg",
+    "curl",
+    "hicolor-icon-theme",
+    "libass",
+    "lcms2",
+    "libarchive",
+    "sdl2",
+    "zimg",
+    "zlib",
+    "alsa-lib",
+    "pipewire",
+    "libpulse",
+    "libplacebo",
+    "libdrm",
+    "libjpeg",
+    "libxkbcommon",
+    "libdisplay-info",
+    "libsixel",
+    "mesa",
+    "libglvnd",
+    "libva",
+    "vulkan-icd-loader"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "meson",
+    "wayland-protocols",
+    "linux-headers",
+    "vulkan-headers"
+  ],
+  "CHECKDEPENDS": [
+    "weston"
+  ],
+  "REPO": "main"
+}

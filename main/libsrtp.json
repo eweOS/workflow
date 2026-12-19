@@ -1,0 +1,32 @@
+{
+  "FILENAME": "libsrtp-2.8.3-1-riscv64.pkg.tar.zst",
+  "NAME": "libsrtp",
+  "BASE": "libsrtp",
+  "VERSION": "2.8.3-1",
+  "DESC": "Library for SRTP (Secure Realtime Transport Protocol)",
+  "CSIZE": "50069",
+  "ISIZE": "155873",
+  "MD5SUM": "83956ca71e4d303d0eb6ba06e37b830e",
+  "SHA256SUM": "050ab0863354f5ba5dbbe9cced21db2d98f6e3f4488744f52fabc30e59ce8542",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxfXTgAKCRDDWOcNd+r/VItAAP9mmEvl4bGq7k4SnevcHmcRBvnLRM5Y9mTbgGuNjmODVAD/d756QkXBT2qupmM4My1ll3MozLxKrZHV5TJAI6XWQgs=",
+  "URL": "https://github.com/cisco/libsrtp",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796724509",
+  "PACKAGER": "visionfive2-3 <abuild@visionfive2-3>",
+  "DEPENDS": [
+    "musl",
+    "nss",
+    "libpcap"
+  ],
+  "PROVIDES": [
+    "libsrtp2.so"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "samurai"
+  ],
+  "REPO": "main"
+}

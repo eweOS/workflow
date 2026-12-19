@@ -1,0 +1,35 @@
+{
+  "FILENAME": "bird2-2.20.1-1-riscv64.pkg.tar.zst",
+  "NAME": "bird2",
+  "BASE": "bird2",
+  "VERSION": "2.20.1-1",
+  "DESC": "RIP, OSPF, BGP, MPLS, BFD, Babel routing daemon",
+  "CSIZE": "537636",
+  "ISIZE": "1212512",
+  "MD5SUM": "41ff1547ee49a562d288ae2aeb3cbd56",
+  "SHA256SUM": "ed91ab8b3feb88a47d19370a2f84a8857de13c57bbe71e4b109d937be43a1879",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxdtqwAKCRDDWOcNd+r/VJpXAP9V6V/ugMz3LV04jqIn58v5J07Nr1eGJbHhv2aJJSmYFgD+KBSoE8OQxUfAOkMBekUZIfRCEKmb5I6maP9LqsBnWQY=",
+  "URL": "https://bird.nic.cz/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796697491",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "musl",
+    "readline",
+    "ncurses",
+    "libssh2"
+  ],
+  "CONFLICTS": [
+    "bird"
+  ],
+  "PROVIDES": [
+    "bird"
+  ],
+  "MAKEDEPENDS": [
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

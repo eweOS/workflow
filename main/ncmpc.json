@@ -1,0 +1,41 @@
+{
+  "FILENAME": "ncmpc-0.56-1-riscv64.pkg.tar.zst",
+  "NAME": "ncmpc",
+  "BASE": "ncmpc",
+  "VERSION": "0.56-1",
+  "DESC": "Fully featured MPD client which runs in a terminal",
+  "CSIZE": "285332",
+  "ISIZE": "805059",
+  "MD5SUM": "b86e7775d0857c129561d0218b903d58",
+  "SHA256SUM": "015c7631d011bd1371288b20adcd794d281cd5b4575b54c2081365322199d3be",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayYIAQAKCRDDWOcNd+r/VFqyAQDmU2NeaFTFVtjzX09Ti06/mEA7sj/UzCceQmjH28PDGAEA2ONnR2aqRWk7D4EOeKZ1BX6zM4IKhhh4btJQXymypgU=",
+  "URL": "https://www.musicpd.org/clients/ncmpc/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797654383",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "pcre2",
+    "fmt",
+    "libfmt.so",
+    "libmpdclient",
+    "libmpdclient.so",
+    "ncurses",
+    "libncursesw.so"
+  ],
+  "OPTDEPENDS": [
+    "python: for lyrics scripts",
+    "python-beautifulsoup4: for lyrics scripts",
+    "python-requests: for lyrics scripts"
+  ],
+  "MAKEDEPENDS": [
+    "boost",
+    "fmt",
+    "libmpdclient",
+    "meson",
+    "ncurses"
+  ],
+  "REPO": "main"
+}
