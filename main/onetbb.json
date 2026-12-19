@@ -1,0 +1,41 @@
+{
+  "FILENAME": "onetbb-2023.2.0-1-x86_64.pkg.tar.zst",
+  "NAME": "onetbb",
+  "BASE": "onetbb",
+  "VERSION": "2023.2.0-1",
+  "DESC": "High level abstract threading library (oneAPI Threading Building Blocks)",
+  "CSIZE": "538151",
+  "ISIZE": "2330138",
+  "MD5SUM": "e4522f1ba1e40f7df3fb9a788cabd375",
+  "SHA256SUM": "b3573d7d80bef91d1bd4587dcc8ee28a73f401115af78d85c6ea50fc104f0aad",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxod3gAKCRDDWOcNd+r/VGo5AP95zHYP2pYLpX1Xl3+9y9BMsB6d4OAA7LeNix4fVS5j0wEAkfEoUiXQoCIdjIMjdwzu3zmd1AJmPgarl7lHauFVuwM=",
+  "URL": "https://uxlfoundation.github.io/oneTBB/",
+  "LICENSE": [
+    "Apache"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796873713",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "REPLACES": [
+    "tbb"
+  ],
+  "DEPENDS": [
+    "hwloc"
+  ],
+  "CONFLICTS": [
+    "tbb"
+  ],
+  "PROVIDES": [
+    "tbb=2023.2.0"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "ninja",
+    "python",
+    "swig",
+    "python-setuptools",
+    "linux-headers",
+    "python-pip"
+  ],
+  "REPO": "main"
+}

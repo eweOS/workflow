@@ -1,0 +1,37 @@
+{
+  "FILENAME": "mpg123-1.34.1-1-x86_64.pkg.tar.zst",
+  "NAME": "mpg123",
+  "BASE": "mpg123",
+  "VERSION": "1.34.1-1",
+  "DESC": "Console based real time MPEG Audio Player for Layer 1, 2 and 3",
+  "CSIZE": "368047",
+  "ISIZE": "850609",
+  "MD5SUM": "b8ecd282f911b3d137cfa0b3a04852d9",
+  "SHA256SUM": "35e72ba95e0702453841355ef6e8dc1b7dddd532aa219050238be9d1853e5ed0",
+  "PGPSIG": "iHQEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxfTkgAKCRDDWOcNd+r/VAiLAPiL1vNtXjrip5QG7WoBZWpM0y7Qf5qF5hxE6pNScjjvAQCxyw+f+/WWCD0hzhTvpZBbpCJW5BwHUPWGarG5538HCw==",
+  "URL": "https://mpg123.de/",
+  "LICENSE": [
+    "LGPL2.1"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796723611",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "alsa-lib"
+  ],
+  "PROVIDES": [
+    "libmpg123.so",
+    "libout123.so",
+    "libsyn123.so"
+  ],
+  "OPTDEPENDS": [
+    "sdl2: for sdl audio support",
+    "libpulse: for pulse audio support",
+    "perl: for conplay"
+  ],
+  "MAKEDEPENDS": [
+    "sdl2",
+    "libpulse"
+  ],
+  "REPO": "main"
+}

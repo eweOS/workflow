@@ -1,0 +1,35 @@
+{
+  "FILENAME": "libinput-1.33.1-1-x86_64.pkg.tar.zst",
+  "NAME": "libinput",
+  "BASE": "libinput",
+  "VERSION": "1.33.1-1",
+  "DESC": "Input device management and event handling library",
+  "CSIZE": "359927",
+  "ISIZE": "1144186",
+  "MD5SUM": "5f4c7548acbc12fafa33e16dcc1ca6aa",
+  "SHA256SUM": "f6c3b0051b77041699a8189a02157c177ad89ea9ed7375f4e0097ec5e98e8ff1",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayagcwAKCRDDWOcNd+r/VMvCAQDKCIN4z4Y8RMyVH1IPmbSDEbKUwY3WVgbWryPLGZBGTQD/ZgV0KWUXCA9eTMgVt98f2b4KFj1zhbrYKnE0DaqhwQY=",
+  "URL": "https://gitlab.freedesktop.org/libinput",
+  "LICENSE": [
+    "custom:X11"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797693599",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "libudev",
+    "libevdev",
+    "mtdev",
+    "lua54"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "wayland-protocols",
+    "check",
+    "linux-headers"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest"
+  ],
+  "REPO": "main"
+}
