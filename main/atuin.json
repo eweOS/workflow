@@ -1,0 +1,37 @@
+{
+  "FILENAME": "atuin-18.25.1-2-loongarch64.pkg.tar.zst",
+  "NAME": "atuin",
+  "BASE": "atuin",
+  "VERSION": "18.25.1-2",
+  "DESC": "Magical shell history",
+  "CSIZE": "21372472",
+  "ISIZE": "62764863",
+  "MD5SUM": "5d3ce5a15174020303dcbd530325462c",
+  "SHA256SUM": "6608c9ed8a3cf131cf8fd4b8ecb66cf3cdf1685cc6f5f19926a5ab7bf790d370",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxqG8QAKCRDDWOcNd+r/VBxkAP9osc+TYH/jpNFeiy+7dhmWmOcY1oqLN3RVZVFVXnc9DwEAo4OYwxLQPGy/vs3uIDx4l5mrIdsJGoIiFPsG6cxu2gE=",
+  "URL": "https://atuin.sh",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796898740",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "musl",
+    "llvm-libs",
+    "sqlite",
+    "openssl",
+    "zstd"
+  ],
+  "OPTDEPENDS": [
+    "blesh: bash integration"
+  ],
+  "MAKEDEPENDS": [
+    "rust"
+  ],
+  "CHECKDEPENDS": [
+    "git",
+    "tzdata"
+  ],
+  "REPO": "main"
+}

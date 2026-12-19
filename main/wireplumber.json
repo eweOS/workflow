@@ -1,0 +1,39 @@
+{
+  "FILENAME": "wireplumber-0.5.19-1-loongarch64.pkg.tar.zst",
+  "NAME": "wireplumber",
+  "BASE": "wireplumber",
+  "VERSION": "0.5.19-1",
+  "DESC": "Session / policy manager implementation for PipeWire",
+  "CSIZE": "323547",
+  "ISIZE": "1224251",
+  "MD5SUM": "7a6099011e3048469b41b8fb18342f40",
+  "SHA256SUM": "8ac135943cfa5d54ddab706866a0015f258f652a917b7ddfe4b542f2c9bf6aa6",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxo9VwAKCRDDWOcNd+r/VJD6AQCLyqa483nBYXm0okTMSTDzsVHngl+J+b5lvan0em1NGAD+JC+LQ3CR8Q0SmkD/Lhk/N9Id/6SP9tAIoaG2GxnPRwk=",
+  "URL": "https://pipewire.pages.freedesktop.org/wireplumber/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796881766",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "libwireplumber=0.5.19-1",
+    "lua54",
+    "pipewire"
+  ],
+  "PROVIDES": [
+    "pipewire-session-manager"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "lua54",
+    "meson",
+    "pipewire",
+    "glib",
+    "python-packaging"
+  ],
+  "CHECKDEPENDS": [
+    "pipewire"
+  ],
+  "REPO": "main"
+}
