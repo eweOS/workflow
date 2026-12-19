@@ -1,0 +1,39 @@
+{
+  "FILENAME": "tor-0.4.9.18-1-aarch64.pkg.tar.zst",
+  "NAME": "tor",
+  "BASE": "tor",
+  "VERSION": "0.4.9.18-1",
+  "DESC": "Anonymizing overlay network.",
+  "CSIZE": "6328854",
+  "ISIZE": "32007508",
+  "MD5SUM": "3bbac8db1467eef52c31e60e378c54c3",
+  "SHA256SUM": "9d9e5df2f999516bec75338689d7b7ec6f6f03c54c1fddff1ae963d0daee1af6",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxkjewAKCRDDWOcNd+r/VMJ/AQDHdLV7W4uBzLddhZtD1JFv6U16ZdTqHSjwrRi1TN7KlwD/UAXC9HMBSCSPee5nZnQAXC3WuAFia7tWKrwWmt5J2As=",
+  "URL": "https://www.torproject.org/download/tor/",
+  "LICENSE": [
+    "BSD-3-Clause",
+    "LGPL-3.0-only",
+    "MIT"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796809496",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "bash",
+    "libcap",
+    "openssl",
+    "libevent",
+    "liblzma.so",
+    "libseccomp.so",
+    "libz.so",
+    "libzstd.so"
+  ],
+  "OPTDEPENDS": [
+    "torsocks: for torify"
+  ],
+  "MAKEDEPENDS": [
+    "ca-certificates",
+    "autoconf"
+  ],
+  "REPO": "main"
+}

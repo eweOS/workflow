@@ -1,0 +1,33 @@
+{
+  "FILENAME": "woff2-1.0.3-1-aarch64.pkg.tar.zst",
+  "NAME": "woff2",
+  "BASE": "woff2",
+  "VERSION": "1.0.3-1",
+  "DESC": "Web Open Font Format 2 reference implementation",
+  "CSIZE": "59954",
+  "ISIZE": "134864",
+  "MD5SUM": "5adab79f99dc4753d854085666594855",
+  "SHA256SUM": "15a10ed9a983c772517264abe797262862305c492471779311687119c5ac0d99",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxJsCwAKCRDDWOcNd+r/VJLrAP9m5eDcBSktdvf/XjWyxJZ/uOMxCsbPSu8cBlY3VXy1YQEAnVw53yJe/2c4rR70+KUZAjCAWxhSy45W2fbMpsBhWAE=",
+  "URL": "https://github.com/google/woff2",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796369423",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "brotli"
+  ],
+  "PROVIDES": [
+    "libwoff2common.so",
+    "libwoff2dec.so",
+    "libwoff2enc.so"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "cmake",
+    "ninja"
+  ],
+  "REPO": "main"
+}

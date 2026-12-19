@@ -1,0 +1,43 @@
+{
+  "FILENAME": "libxkbcommon-1.13.3-1-aarch64.pkg.tar.zst",
+  "NAME": "libxkbcommon",
+  "BASE": "libxkbcommon",
+  "VERSION": "1.13.3-1",
+  "DESC": "Keymap handling library for toolkits and window systems",
+  "CSIZE": "302101",
+  "ISIZE": "935546",
+  "MD5SUM": "ab2723af5436b287221385e3665d2e91",
+  "SHA256SUM": "561da1d6fefd2dad6defb15ea729d32c818086a25fa2700da11f5ee13ab2bc09",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxoN0wAKCRDDWOcNd+r/VEh+AP9IvdGXc/M4HZ1/aET/1FgbhwxGv25DusU9bJgjJdlMagEA4tbhyoGubTAqNOdxQqMT+Z/U67yEUkazsCfgfqP13Ag=",
+  "URL": "https://xkbcommon.org/",
+  "LICENSE": [
+    "MIT",
+    "MIT-open-group",
+    "HPND",
+    "HPND-sell-variant",
+    "X11",
+    "LicenseRef-digital-equipment-corporation"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796869604",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "libxml2",
+    "xkeyboard-config"
+  ],
+  "PROVIDES": [
+    "libxkbcommon.so",
+    "libxkbregistry.so"
+  ],
+  "MAKEDEPENDS": [
+    "libxml2",
+    "meson",
+    "bison",
+    "wayland",
+    "wayland-protocols"
+  ],
+  "CHECKDEPENDS": [
+    "weston"
+  ],
+  "REPO": "main"
+}

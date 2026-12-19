@@ -1,0 +1,44 @@
+{
+  "FILENAME": "python-lark-parser-1.3.1-1-any.pkg.tar.zst",
+  "NAME": "python-lark-parser",
+  "BASE": "python-lark-parser",
+  "VERSION": "1.3.1-1",
+  "DESC": "A modern parsing library",
+  "CSIZE": "318213",
+  "ISIZE": "1331799",
+  "MD5SUM": "8d9e0cae8333e8a44b9125fd52e74805",
+  "SHA256SUM": "bd76f71e26e7df206c305c07cebf8b1ebe840ddfe8c7d3b6075b54d7daeb0372",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayacvQAKCRDDWOcNd+r/VMsWAQCq9OxES17b43WNm4JTFqbtCMI6yYsM6XJmYeUgS4IGoQD+Pdt6E3c+vkNvkjJQFFppfZB6ABQBSGFx27Dv6RfBMAs=",
+  "URL": "https://github.com/lark-parser/lark",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1797692665",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "python",
+    "python-typing_extensions"
+  ],
+  "PROVIDES": [
+    "python-lark"
+  ],
+  "OPTDEPENDS": [
+    "python-atomicwrites: for atomic_cache",
+    "python-regex: for regex support"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "python-build",
+    "python-installer",
+    "python-setuptools",
+    "python-setuptools-scm",
+    "python-wheel"
+  ],
+  "CHECKDEPENDS": [
+    "python-tzlocal",
+    "python-atomicwrites",
+    "python-regex"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,45 @@
+{
+  "FILENAME": "sdl3-3.4.22-1-aarch64.pkg.tar.zst",
+  "NAME": "sdl3",
+  "BASE": "sdl3",
+  "VERSION": "3.4.22-1",
+  "DESC": "A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard (Version 3)",
+  "CSIZE": "1685817",
+  "ISIZE": "6311854",
+  "MD5SUM": "e582d0e934fd76cbcdf63b10bf2ccb7a",
+  "SHA256SUM": "b7e8fd2c3ca6177844a8991de1b1c6ac57c222cc353aa48dfe4b358029ef01dd",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxdrMgAKCRDDWOcNd+r/VFrKAP9ZQ9TBvs+diefbU0H2Mn4lc92zy3AXYZLliZ23cBjGYQEA925lbWDz2L0g07MEJer/7w6x7Y3lMZiGuU1jxoTH/wc=",
+  "URL": "https://www.libsdl.org",
+  "LICENSE": [
+    "Zlib"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796696812",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "mesa"
+  ],
+  "OPTDEPENDS": [
+    "alsa-lib: ALSA audio driver",
+    "libpulse: PulseAudio audio driver",
+    "pipewire: PipeWire audio driver",
+    "vulkan-driver: vulkan renderer",
+    "libdecor: Wayland client decorations"
+  ],
+  "MAKEDEPENDS": [
+    "alsa-lib",
+    "mesa",
+    "libpulse",
+    "wayland",
+    "libxkbcommon",
+    "wayland-protocols",
+    "meson",
+    "ninja",
+    "pipewire",
+    "linux-headers",
+    "libdecor",
+    "vulkan-headers",
+    "cmake"
+  ],
+  "REPO": "main"
+}
