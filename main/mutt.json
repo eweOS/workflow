@@ -1,0 +1,35 @@
+{
+  "FILENAME": "mutt-2.5.0-1-riscv64.pkg.tar.zst",
+  "NAME": "mutt",
+  "BASE": "mutt",
+  "VERSION": "2.5.0-1",
+  "DESC": "The Mutt E-mail Client.",
+  "CSIZE": "2203131",
+  "ISIZE": "8589892",
+  "MD5SUM": "045131008dfe7c070e38e806684ebc18",
+  "SHA256SUM": "a17df1424e8e915ac6f42b454f1f30ce34eb9559344ab1070fe374c2f8b1d8cc",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydo+QAKCRDDWOcNd+r/VMMJAQDbE6QO8ECzfO6DyAynlIr6roFW4MD2Un2N88qzdpeaxAD/aeeGGl03kj12wvDq5zAjUL+0cCqZk2VDhn7tf1azMgw=",
+  "URL": "http://www.mutt.org/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797744855",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "ncurses",
+    "sqlite",
+    "zlib-ng",
+    "openssl",
+    "libsasl",
+    "gdbm",
+    "libidn2",
+    "gpgme",
+    "libgpg-error"
+  ],
+  "OPTDEPENDS": [
+    "perl: for smime_keys",
+    "python: for mutt_oauth2.py and markdown2html"
+  ],
+  "REPO": "main"
+}

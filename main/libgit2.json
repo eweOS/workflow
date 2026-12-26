@@ -1,0 +1,35 @@
+{
+  "FILENAME": "libgit2-1:1.9.8-1-riscv64.pkg.tar.zst",
+  "NAME": "libgit2",
+  "BASE": "libgit2",
+  "VERSION": "1:1.9.8-1",
+  "DESC": "A linkable library for Git",
+  "CSIZE": "1000805",
+  "ISIZE": "2797737",
+  "MD5SUM": "2ba092c77b1d4dd23f1e6d96445d6065",
+  "SHA256SUM": "15932c1b13dc57e8ebff7ba1ab12c1b8d41ef6228cad10229ff98c410099f20b",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaygKOwAKCRDDWOcNd+r/VA+wAQDF/c3LodvKj6jEPBVulQrmyGWNjKC8t2jl8rfUg7tzZAEArKRaSn6Bf9KT69gSgAHq/om6ol/4CtQUTm75af2vHww=",
+  "URL": "https://libgit2.org",
+  "LICENSE": [
+    "GPL-2.0-only WITH GCC-exception-2.0"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797786192",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "llhttp",
+    "musl",
+    "openssl",
+    "pcre2",
+    "zlib"
+  ],
+  "PROVIDES": [
+    "libgit2.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "libssh2",
+    "python"
+  ],
+  "REPO": "main"
+}

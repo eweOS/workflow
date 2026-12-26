@@ -1,0 +1,43 @@
+{
+  "FILENAME": "libalpm-7.1.0-6-riscv64.pkg.tar.zst",
+  "NAME": "libalpm",
+  "BASE": "pacman",
+  "VERSION": "7.1.0-6",
+  "DESC": "Arch Linux package management library",
+  "CSIZE": "301250",
+  "ISIZE": "1192473",
+  "MD5SUM": "456a124110060ba6d67ba38274434214",
+  "SHA256SUM": "aeed3166a4c05fe7a94ba082041305ef0a0f580e164ff7a94074d063c66b131e",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaygLBQAKCRDDWOcNd+r/VCo+AP4xfrbkqqsbyG3yZvVVSicsrIr35XlkwjlZLSmsAi288gD/TWqNI21pMm+pJ6F0K+cj5ei9D5g8d8BjHFEeKpkvvww=",
+  "URL": "https://www.archlinux.org/pacman/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797786375",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "libarchive",
+    "curl",
+    "gettext",
+    "gpgme",
+    "openssl"
+  ],
+  "PROVIDES": [
+    "libalpm.so"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "libarchive",
+    "openssl",
+    "ninja",
+    "acl",
+    "curl",
+    "xz",
+    "gpgme"
+  ],
+  "CHECKDEPENDS": [
+    "python"
+  ],
+  "REPO": "main"
+}

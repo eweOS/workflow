@@ -1,0 +1,47 @@
+{
+  "FILENAME": "fluidsynth-2.6.4-1-riscv64.pkg.tar.zst",
+  "NAME": "fluidsynth",
+  "BASE": "fluidsynth",
+  "VERSION": "2.6.4-1",
+  "DESC": "A real-time software synthesizer based on the SoundFont 2 specifications",
+  "GROUPS": [
+    "pro-audio"
+  ],
+  "CSIZE": "320246",
+  "ISIZE": "697805",
+  "MD5SUM": "3ef067416751771d8d58116344ac6538",
+  "SHA256SUM": "ba35ae91c73e72b5743838d8fc1b5394f1ad3539ae2a20e2ddd7eae56df864ce",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqfoAAKCRDDWOcNd+r/VLsiAP4roD73gf5E8EWukk51jnwm6qdo0CmGJlADnBDnQZu9HwD9GkCCDc6jHvQ7bL7v0rnHvkEPUgGMnVuatrcvoanq1wc=",
+  "URL": "https://www.fluidsynth.org/",
+  "LICENSE": [
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797955392",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "sdl2",
+    "alsa-lib",
+    "dbus",
+    "glib2",
+    "pipewire",
+    "libpulse",
+    "libsndfile",
+    "readline"
+  ],
+  "PROVIDES": [
+    "libfluidsynth.so",
+    "soundfont-synthesizer"
+  ],
+  "MAKEDEPENDS": [
+    "alsa-lib",
+    "cmake",
+    "dbus",
+    "glib2",
+    "pipewire",
+    "libpulse",
+    "libsndfile",
+    "readline"
+  ],
+  "REPO": "main"
+}

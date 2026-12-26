@@ -1,0 +1,33 @@
+{
+  "FILENAME": "libjpeg-3.2.2-1-riscv64.pkg.tar.zst",
+  "NAME": "libjpeg",
+  "BASE": "libjpeg",
+  "VERSION": "3.2.2-1",
+  "DESC": "JPEG image codec with accelerated baseline compression and decompression",
+  "CSIZE": "581793",
+  "ISIZE": "2207998",
+  "MD5SUM": "b87f6df8a9638dfac99ccf9f1ca8612d",
+  "SHA256SUM": "a0edee504750b8c68655e5404511c0e758fb6e1ab76273fbf03f817ca7ff2099",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayddtQAKCRDDWOcNd+r/VGbuAP4/YYC+UIqBQowrfAQbl6tq+Yb0s4JAyHksgDdIhiU45AEAw7bnVxGqrV5kE1X+z3nFo73/+CbzVgUViaJEVbNzmw8=",
+  "URL": "https://libjpeg-turbo.org/",
+  "LICENSE": [
+    "BSD-3-Clause",
+    "IJG"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797741783",
+  "PACKAGER": "visionfive2-3 <abuild@visionfive2-3>",
+  "PROVIDES": [
+    "libjpeg",
+    "libjpeg.so",
+    "libturbojpeg.so",
+    "libjpeg-turbo"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "ninja",
+    "nasm",
+    "linux-uapi-headers"
+  ],
+  "REPO": "main"
+}

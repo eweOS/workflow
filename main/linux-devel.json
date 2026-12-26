@@ -1,0 +1,37 @@
+{
+  "FILENAME": "linux-devel-7.3.8-1-riscv64.pkg.tar.zst",
+  "NAME": "linux-devel",
+  "BASE": "linux",
+  "VERSION": "7.3.8-1",
+  "DESC": "Headers and scripts for building modules for the Linux kernel",
+  "CSIZE": "36169384",
+  "ISIZE": "198960812",
+  "MD5SUM": "fa421cf992aab7ff4d70a779d0dc40ff",
+  "SHA256SUM": "e28dc628c18d3c098dad08c4eb1aa52323b18e4f2cdc56a1721dc61da95ad0e0",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayax8gAKCRDDWOcNd+r/VOIKAQC/veC+BcodbvadHpQByqO5Iu46EY0jebttERJT7WTD3QD/dbGM1Y3it7urTSDxsE7333iKkWgrkA01SjiVjrd6ZgQ=",
+  "URL": "http://www.kernel.org",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797695639",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "pahole",
+    "xxhash"
+  ],
+  "MAKEDEPENDS": [
+    "bison",
+    "flex",
+    "perl",
+    "python",
+    "libelf",
+    "linux-headers",
+    "rsync",
+    "lld",
+    "git",
+    "pahole",
+    "xxhash"
+  ],
+  "REPO": "main"
+}

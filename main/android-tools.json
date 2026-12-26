@@ -1,0 +1,42 @@
+{
+  "FILENAME": "android-tools-37.0.1-1-riscv64.pkg.tar.zst",
+  "NAME": "android-tools",
+  "BASE": "android-tools",
+  "VERSION": "37.0.1-1",
+  "DESC": "Android platform tools",
+  "CSIZE": "3961623",
+  "ISIZE": "11337462",
+  "MD5SUM": "ff8a907e6d5a8be872496ad61151f590",
+  "SHA256SUM": "3b1f33e1917c533df71858fd38cd275ce76671032bb2209f1b7431ce0985f4e3",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaya1UgAKCRDDWOcNd+r/VPlxAQCJNc1klRjV3H/2OpT5nln8wfg+uif5fAn7oVkF8wxktwD/elc8TG9WHREX1GdQVklB/x0FnP+mQN//ZlvV/QXJLgc=",
+  "URL": "http://tools.android.com/",
+  "LICENSE": [
+    "Apache-2.0",
+    "MIT"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797698686",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "brotli",
+    "fmt",
+    "libusb",
+    "pcre2",
+    "protobuf",
+    "zstd",
+    "python",
+    "abseil-cpp"
+  ],
+  "OPTDEPENDS": [
+    "python: mkbootimg, unpack_bootimg and repack_bootimg support"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "go",
+    "googletest",
+    "perl",
+    "linux-headers",
+    "bsd-compat-headers"
+  ],
+  "REPO": "main"
+}

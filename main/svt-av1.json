@@ -1,0 +1,33 @@
+{
+  "FILENAME": "svt-av1-4.3.0-1-riscv64.pkg.tar.zst",
+  "NAME": "svt-av1",
+  "BASE": "svt-av1",
+  "VERSION": "4.3.0-1",
+  "DESC": "Scalable Video Technology AV1 encoder and decoder",
+  "CSIZE": "1038478",
+  "ISIZE": "1942836",
+  "MD5SUM": "fc50ec99ece0a606845fc74a4d4834e2",
+  "SHA256SUM": "5546317143fc3fc1e5e8473efa0ee30fdbe32285494aba119d825ec1c67ddf1a",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqEmwAKCRDDWOcNd+r/VGE9AQCSLkOK6wGv2UeETv4JxmR33kC9OXhEhjJ7s8z67YOv7gD+PERLhqDTAnWECmbNLMBEUNRSKbL33Y3rQRZFF7EBHgE=",
+  "URL": "https://gitlab.com/AOMediaCodec/SVT-AV1",
+  "LICENSE": [
+    "BSD-3-Clause-Clear",
+    "LicenseRef-AOMPL-1.0"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797948544",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libSvtAv1Enc.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "git",
+    "nasm",
+    "ninja"
+  ],
+  "REPO": "main"
+}

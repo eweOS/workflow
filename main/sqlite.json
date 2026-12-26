@@ -1,0 +1,29 @@
+{
+  "FILENAME": "sqlite-3.55.0-1-riscv64.pkg.tar.zst",
+  "NAME": "sqlite",
+  "BASE": "sqlite",
+  "VERSION": "3.55.0-1",
+  "DESC": "A C library that implements an SQL database engine",
+  "CSIZE": "1468550",
+  "ISIZE": "3250255",
+  "MD5SUM": "99d9178cde31c4209e892dccb774a660",
+  "SHA256SUM": "453f9bf3386775bcdcdc66ac6015ee05f1d8e9eb7fdad8e2a83e4ef01eff2a60",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayagFAAKCRDDWOcNd+r/VKbxAP9WqJNjYLltYglxCKCuvZVm4qCikwwkH99AL8CAckDsQgD/Q9veJDPFJ6t14IUqeSg+s9CsSvXdFtoTrzvCzBnGMg0=",
+  "URL": "https://www.sqlite.org/",
+  "LICENSE": [
+    "blessing"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797693342",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "musl",
+    "readline",
+    "zlib"
+  ],
+  "PROVIDES": [
+    "sqlite3",
+    "libsqlite3.so"
+  ],
+  "REPO": "main"
+}

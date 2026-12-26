@@ -1,0 +1,45 @@
+{
+  "FILENAME": "fcitx5-gtk-5.1.8-1-riscv64.pkg.tar.zst",
+  "NAME": "fcitx5-gtk",
+  "BASE": "fcitx5-gtk",
+  "VERSION": "5.1.8-1",
+  "DESC": "Fcitx5 gtk im module and glib based dbus client library",
+  "GROUPS": [
+    "fcitx5-im"
+  ],
+  "CSIZE": "80252",
+  "ISIZE": "259408",
+  "MD5SUM": "d68669cb4f1818bcf0bb6f645178d5e2",
+  "SHA256SUM": "249c593f96c1bc224ac98daa32bccc908037e0d67b231a536c514aa1ccdabd4d",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCawragQAKCRDDWOcNd+r/VGJ/AP9oFpE2HYGe5m5trix1sdQaTgyTfZwll5kIxxLLYgIvPgEA2s5wVaOJrvBJma1SXgYc1NPzrF9Cib2r7okQNdipRAs=",
+  "URL": "https://github.com/fcitx/fcitx5-gtk",
+  "LICENSE": [
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1795873484",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "musl",
+    "llvm-libs",
+    "glib",
+    "libxkbcommon",
+    "pango",
+    "cairo",
+    "gdk-pixbuf"
+  ],
+  "PROVIDES": [
+    "fcitx-gtk"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "extra-cmake-modules",
+    "gobject-introspection",
+    "gtk3",
+    "gtk4",
+    "ninja",
+    "vulkan-headers",
+    "zstd"
+  ],
+  "REPO": "main"
+}

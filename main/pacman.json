@@ -1,0 +1,42 @@
+{
+  "FILENAME": "pacman-7.1.0-6-riscv64.pkg.tar.zst",
+  "NAME": "pacman",
+  "BASE": "pacman",
+  "VERSION": "7.1.0-6",
+  "DESC": "A library-based package manager with dependency support",
+  "CSIZE": "763054",
+  "ISIZE": "3640944",
+  "MD5SUM": "95eee80eef1f4613e20ad11aac818b1a",
+  "SHA256SUM": "78ca9e66d3e702938d527acb4db9761f735e09b1e4f6efd35f44fda41e162bdc",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaygLBQAKCRDDWOcNd+r/VCh1APsHdjfmk0Og6z4Mfwtpvq1bSj5Js1o26Mokv7IemL7NhQD9GR+zaCtrjUiJ70pYwvTpPHBUK06C7vYsfR0VmBV+WAI=",
+  "URL": "https://www.archlinux.org/pacman/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797786375",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "bash",
+    "libalpm=7.1.0",
+    "fakeroot",
+    "pacman-mirrorlist"
+  ],
+  "PROVIDES": [
+    "makepkg"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "libarchive",
+    "openssl",
+    "ninja",
+    "acl",
+    "curl",
+    "xz",
+    "gpgme"
+  ],
+  "CHECKDEPENDS": [
+    "python"
+  ],
+  "REPO": "main"
+}

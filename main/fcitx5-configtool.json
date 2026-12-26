@@ -1,0 +1,37 @@
+{
+  "FILENAME": "fcitx5-configtool-5.1.17-1-riscv64.pkg.tar.zst",
+  "NAME": "fcitx5-configtool",
+  "BASE": "fcitx5-configtool",
+  "VERSION": "5.1.17-1",
+  "DESC": "Configuration tool for fcitx5",
+  "CSIZE": "365220",
+  "ISIZE": "1291119",
+  "MD5SUM": "2cecb3351d034b896462feb829636f53",
+  "SHA256SUM": "951ea91f3ac99aac460fbe75af03cb64b5477813b5e9bbca5d5f05752bf4823f",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCawriLQAKCRDDWOcNd+r/VNVzAP9LdUlNDEb0bEMiXB1dXn/vPaohszkNJHcSUOu7I5EfcwEArTrdYTtJ7bmSZezTd+qu83Nh2HknrbXQF+l60LxXfAs=",
+  "URL": "https://github.com/fcitx/fcitx5-configtool",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1795875281",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "fcitx5",
+    "fcitx5-qt",
+    "qt6-base",
+    "qt6-svg",
+    "kwidgetsaddons",
+    "kitemviews",
+    "iso-codes"
+  ],
+  "PROVIDES": [
+    "libFcitx5Migrator.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "extra-cmake-modules",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

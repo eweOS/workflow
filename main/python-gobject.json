@@ -1,0 +1,37 @@
+{
+  "FILENAME": "python-gobject-3.58.1-1-riscv64.pkg.tar.zst",
+  "NAME": "python-gobject",
+  "BASE": "python-gobject",
+  "VERSION": "3.58.1-1",
+  "DESC": "Python bindings for GLib/GObject/GIO/GTK",
+  "CSIZE": "354354",
+  "ISIZE": "1463628",
+  "MD5SUM": "4e965edf302a80d5f0e98dfa07df0dbb",
+  "SHA256SUM": "e05dfec3192983328c17466478bf9dbdd3759288b4db083c7f52ded12cf5e30f",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw/vawAKCRDDWOcNd+r/VEO1AQDpC22wkZuK0CJjf6a/w3bTj4Eq5GfQUam7nwRdk8jTAgD9Fvwfmd+bh+yUQe0gn+XbvIX+z6pcM80U0dL1OGbeZAQ=",
+  "URL": "https://pygobject.gnome.org/",
+  "LICENSE": [
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796206355",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "gobject-introspection-runtime",
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "cairo: Cairo bindings"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "gobject-introspection",
+    "meson",
+    "python-cairo",
+    "python-setuptools"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest"
+  ],
+  "REPO": "main"
+}
