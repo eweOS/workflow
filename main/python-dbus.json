@@ -1,0 +1,35 @@
+{
+  "FILENAME": "python-dbus-1.5.1-1-loongarch64.pkg.tar.zst",
+  "NAME": "python-dbus",
+  "BASE": "python-dbus",
+  "VERSION": "1.5.1-1",
+  "DESC": "Python bindings for D-Bus",
+  "CSIZE": "138375",
+  "ISIZE": "630355",
+  "MD5SUM": "fed37da217fa670676d81efef0fe2f3d",
+  "SHA256SUM": "2b597126cc0c3814d334c54c9b21cd92e3e9d781208c58ae518ed2eeb774ec88",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw/cogAKCRDDWOcNd+r/VO9kAQC5wTGzudFbq+1SdovmpNHZoRXOvi6GCROaCScU8zXh8wEAw7WQ6cwf9faemK7Hs+xSQoJL+bNfap2jeYKLXMTu5Ag=",
+  "URL": "https://www.freedesktop.org/wiki/Software/dbus/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796201626",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "dbus",
+    "glib2",
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "python-gobject: D-Bus services via PyGI"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "meson",
+    "python-pyproject-metadata",
+    "python-tomli",
+    "python-gobject"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,37 @@
+{
+  "FILENAME": "mtr-gtk-0.97-1-loongarch64.pkg.tar.zst",
+  "NAME": "mtr-gtk",
+  "BASE": "mtr",
+  "VERSION": "0.97-1",
+  "DESC": "Combines the functionality of traceroute and ping into one tool",
+  "CSIZE": "76162",
+  "ISIZE": "167448",
+  "MD5SUM": "7790e6ede4b5e0fba843c0e8d707a176",
+  "SHA256SUM": "9ec074e7773447911deedc68182a86409fa752b092791b14c5368571ef5ab736",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayYDJgAKCRDDWOcNd+r/VJ8QAP9PMSI/b5qW9JptBldGMLE97i1n7IicGa57WCNj/BIy3AD/S9aS4r8Twjte1DQK1U2/nXfesM+LGub2Jy4pEAZLKAU=",
+  "URL": "https://www.bitwizard.nl/mtr/",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797653346",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "musl",
+    "jansson",
+    "ncurses",
+    "libcap",
+    "gtk3"
+  ],
+  "CONFLICTS": [
+    "mtr"
+  ],
+  "PROVIDES": [
+    "mtr"
+  ],
+  "MAKEDEPENDS": [
+    "gtk3",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

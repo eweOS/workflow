@@ -1,0 +1,31 @@
+{
+  "FILENAME": "greetd-0.10.3-9-loongarch64.pkg.tar.zst",
+  "NAME": "greetd",
+  "BASE": "greetd",
+  "VERSION": "0.10.3-9",
+  "DESC": "Generic greeter daemon",
+  "CSIZE": "319983",
+  "ISIZE": "674607",
+  "MD5SUM": "2b006d02b792458f536ceda03c8d69e1",
+  "SHA256SUM": "468d2245b591bccd61c52e06973c31fe67c42750ad0ef6d9d40ecb79222c6ca2",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydcBAAKCRDDWOcNd+r/VMmWAP4h8cRJ27a/BS1IJ0/uZMDYR/AL8GLHn7y+uiS3bDIoqwD/caFxUGz+p84VI3FTPBnKGquvC1iyx62iNPFxDxlDAAc=",
+  "URL": "https://git.sr.ht/~kennylevinsen/greetd",
+  "LICENSE": [
+    "GPL-3.0-only"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797741610",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "greetd-agreety",
+    "pam"
+  ],
+  "OPTDEPENDS": [
+    "turnstile: user service and session manager support"
+  ],
+  "MAKEDEPENDS": [
+    "rust",
+    "pam"
+  ],
+  "REPO": "main"
+}

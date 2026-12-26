@@ -1,0 +1,42 @@
+{
+  "FILENAME": "pacman-7.1.0-6-loongarch64.pkg.tar.zst",
+  "NAME": "pacman",
+  "BASE": "pacman",
+  "VERSION": "7.1.0-6",
+  "DESC": "A library-based package manager with dependency support",
+  "CSIZE": "762276",
+  "ISIZE": "3675868",
+  "MD5SUM": "7ba64c28f6f80e3f7f60db99f99e1453",
+  "SHA256SUM": "b782a58e005cd650479efd660edc212dbca9f7eab7c31797f2464c7cacc7cc91",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaygKTgAKCRDDWOcNd+r/VOD2AP0ZH0IQKOIzIy1FXgnPTfveB7P+m15G9Uqox7Y6YgDRmQD+OFSlrHt1FgGari+Y3VkW7nmyfN++MgZjiMY/Rfm6zAY=",
+  "URL": "https://www.archlinux.org/pacman/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797786258",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "bash",
+    "libalpm=7.1.0",
+    "fakeroot",
+    "pacman-mirrorlist"
+  ],
+  "PROVIDES": [
+    "makepkg"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "libarchive",
+    "openssl",
+    "ninja",
+    "acl",
+    "curl",
+    "xz",
+    "gpgme"
+  ],
+  "CHECKDEPENDS": [
+    "python"
+  ],
+  "REPO": "main"
+}

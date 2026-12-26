@@ -1,0 +1,33 @@
+{
+  "FILENAME": "svt-av1-4.3.0-1-loongarch64.pkg.tar.zst",
+  "NAME": "svt-av1",
+  "BASE": "svt-av1",
+  "VERSION": "4.3.0-1",
+  "DESC": "Scalable Video Technology AV1 encoder and decoder",
+  "CSIZE": "1023574",
+  "ISIZE": "2193876",
+  "MD5SUM": "e5f4d9e5e0bea27559dff1cb924dabee",
+  "SHA256SUM": "ed29d287329a139eae8dce153883dc3869370e48c3aba29a564b1a976590620f",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqD/gAKCRDDWOcNd+r/VOndAQDT1gu7G6jyHdpPqBy7+crltfNyLb6vHzrQManVRthGCwD/QwkYJPB7R4ZHCRjGElOd6wnMYmvhIHBBt2Wj8MShRwA=",
+  "URL": "https://gitlab.com/AOMediaCodec/SVT-AV1",
+  "LICENSE": [
+    "BSD-3-Clause-Clear",
+    "LicenseRef-AOMPL-1.0"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797948459",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libSvtAv1Enc.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "git",
+    "nasm",
+    "ninja"
+  ],
+  "REPO": "main"
+}

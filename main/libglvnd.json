@@ -1,0 +1,35 @@
+{
+  "FILENAME": "libglvnd-1.7.1-1-loongarch64.pkg.tar.zst",
+  "NAME": "libglvnd",
+  "BASE": "libglvnd",
+  "VERSION": "1.7.1-1",
+  "DESC": "The GL Vendor-Neutral Dispatch library",
+  "CSIZE": "432061",
+  "ISIZE": "3564755",
+  "MD5SUM": "6f8bd93a3de00f169af0d0478c2cfc59",
+  "SHA256SUM": "c0899a89410e4f552769f131a617819dfc46bd72ef89b58b5b5c22d5c2d0cb40",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayaebQAKCRDDWOcNd+r/VC6gAP94D23jU2KqSqbiqEYi6A1QuqMYgyq6maw06e6Hhl4sUgEAjb51j2EBPsw0QCMieBK2Xcu8UUMfEjBeIrPi90AL7wg=",
+  "URL": "https://gitlab.freedesktop.org/glvnd/libglvnd",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797693097",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libgl",
+    "libegl",
+    "libgles"
+  ],
+  "OPTDEPENDS": [
+    "mesa: An open-source implementation of graphics and computation APIs"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "meson"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,33 @@
+{
+  "FILENAME": "dinit-0.23.0-1-loongarch64.pkg.tar.zst",
+  "NAME": "dinit",
+  "BASE": "dinit",
+  "VERSION": "0.23.0-1",
+  "DESC": "Service monitoring / 'init' system",
+  "CSIZE": "272819",
+  "ISIZE": "754800",
+  "MD5SUM": "f33db6972ab4133cc821f356d71612e4",
+  "SHA256SUM": "2871831923202843246b9d0ad1d2963a4c5665ba7e9c39aaf0dc6bec78564304",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydZlgAKCRDDWOcNd+r/VKgzAPwN8StPRzcbDdCRaJifyQDP55+kdqe/I0HzH7o+gECMwAEA7A6W0OP3zc7r0ET/IRboAX/z8FvlSf58Isq/TKCqFAU=",
+  "URL": "https://github.com/davmac314/dinit",
+  "LICENSE": [
+    "Apache-2.0"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797740984",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "busybox",
+    "musl",
+    "llvm-libs",
+    "libcap"
+  ],
+  "OPTDEPENDS": [
+    "dinit-services: dinit service files"
+  ],
+  "MAKEDEPENDS": [
+    "make",
+    "linux-uapi-headers"
+  ],
+  "REPO": "main"
+}
