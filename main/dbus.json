@@ -1,0 +1,38 @@
+{
+  "FILENAME": "dbus-1.16.6-3-aarch64.pkg.tar.zst",
+  "NAME": "dbus",
+  "BASE": "dbus",
+  "VERSION": "1.16.6-3",
+  "DESC": "Freedesktop.org message bus system",
+  "CSIZE": "535301",
+  "ISIZE": "1471011",
+  "MD5SUM": "44b25a876b6a0bca4a6d8bae89dc95f5",
+  "SHA256SUM": "6312e8b5b787f3b6882fe9372eb8bd3531ee8e95aa44b28e8dd7157e4ce3df65",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqZkwAKCRDDWOcNd+r/VCGVAP9zJ/VmOP9NIbYXZhsYVtBNUQ/+lJvP4gWRtE8w/ATDpQEAxd0Ub9nGSR+NpvKkOUAhdMsf9O3Y4Yk3IrOFbr5YLAk=",
+  "URL": "https://wiki.freedesktop.org/www/Software/dbus/",
+  "LICENSE": [
+    "GPL-2.0-or-later",
+    "custom"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797953999",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl",
+    "expat",
+    "glib"
+  ],
+  "PROVIDES": [
+    "libdbus",
+    "libdbus-1.so"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "linux-headers",
+    "meson",
+    "ninja",
+    "libxslt",
+    "docbook-xsl"
+  ],
+  "REPO": "main"
+}

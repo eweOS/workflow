@@ -1,0 +1,33 @@
+{
+  "FILENAME": "dinit-0.23.0-1-aarch64.pkg.tar.zst",
+  "NAME": "dinit",
+  "BASE": "dinit",
+  "VERSION": "0.23.0-1",
+  "DESC": "Service monitoring / 'init' system",
+  "CSIZE": "275978",
+  "ISIZE": "625792",
+  "MD5SUM": "f069dece6df70a79fbe6faf8c4ff2706",
+  "SHA256SUM": "b4a78a49faf9acbb7b7984e3fd1d08ac616f595eae1268aa0b62ff559075ac98",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydZmwAKCRDDWOcNd+r/VJlQAP9tw9HrJ/kNnqIGvwL/m2spywMFrBEHBHSrRY3L7l6zGwD/VBY521OM1fvCUr71x9VRCZCcdDJbVpmd6wZ01xm9QAA=",
+  "URL": "https://github.com/davmac314/dinit",
+  "LICENSE": [
+    "Apache-2.0"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797740986",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "busybox",
+    "musl",
+    "llvm-libs",
+    "libcap"
+  ],
+  "OPTDEPENDS": [
+    "dinit-services: dinit service files"
+  ],
+  "MAKEDEPENDS": [
+    "make",
+    "linux-uapi-headers"
+  ],
+  "REPO": "main"
+}

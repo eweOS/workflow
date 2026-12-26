@@ -1,0 +1,35 @@
+{
+  "FILENAME": "libinput-1.33.1-1-aarch64.pkg.tar.zst",
+  "NAME": "libinput",
+  "BASE": "libinput",
+  "VERSION": "1.33.1-1",
+  "DESC": "Input device management and event handling library",
+  "CSIZE": "358526",
+  "ISIZE": "1162394",
+  "MD5SUM": "48ce07c9d48208b211b24e4209e61d61",
+  "SHA256SUM": "e0db16c1d5048b28c131956d1890b154f837f094c638bc67c7ed1d5361bb8996",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayagdwAKCRDDWOcNd+r/VKCuAP9KXvltKeVgWO+C0CM8xW/6HBxptf4XgReuQyAlK4F+NwEAj9cMFJ6sT8JO18YRulCYYND++fhfpHV+VrpeV0KqMwE=",
+  "URL": "https://gitlab.freedesktop.org/libinput",
+  "LICENSE": [
+    "custom:X11"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797693609",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "libudev",
+    "libevdev",
+    "mtdev",
+    "lua54"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "wayland-protocols",
+    "check",
+    "linux-headers"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest"
+  ],
+  "REPO": "main"
+}

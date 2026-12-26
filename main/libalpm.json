@@ -1,0 +1,43 @@
+{
+  "FILENAME": "libalpm-7.1.0-6-aarch64.pkg.tar.zst",
+  "NAME": "libalpm",
+  "BASE": "pacman",
+  "VERSION": "7.1.0-6",
+  "DESC": "Arch Linux package management library",
+  "CSIZE": "306930",
+  "ISIZE": "1247825",
+  "MD5SUM": "becc5df6a65c35f33ec49cf387361eb8",
+  "SHA256SUM": "87501b9b908eecefcbecdac7dc1ccac2132611acddb2bb2767d548d03ae54056",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaygKWwAKCRDDWOcNd+r/VEwXAP4yStz9GBy6gPQjk0QoF/OjFYWLe97Hg4LnfeqG2XTO5AEA7CtqiWz5GZEiiAo7p0KsFKzOFBTHN1+cPsBsLux2ogU=",
+  "URL": "https://www.archlinux.org/pacman/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797786263",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "libarchive",
+    "curl",
+    "gettext",
+    "gpgme",
+    "openssl"
+  ],
+  "PROVIDES": [
+    "libalpm.so"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "libarchive",
+    "openssl",
+    "ninja",
+    "acl",
+    "curl",
+    "xz",
+    "gpgme"
+  ],
+  "CHECKDEPENDS": [
+    "python"
+  ],
+  "REPO": "main"
+}

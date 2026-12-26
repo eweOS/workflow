@@ -1,0 +1,41 @@
+{
+  "FILENAME": "git-2.98.0-1-aarch64.pkg.tar.zst",
+  "NAME": "git",
+  "BASE": "git",
+  "VERSION": "2.98.0-1",
+  "DESC": "the fast distributed version control system",
+  "CSIZE": "17914492",
+  "ISIZE": "45663224",
+  "MD5SUM": "797c413e489be3377e419c8ec3abb7c2",
+  "SHA256SUM": "0cfc039a2466bfb3830773033b30e1df7021da19e359cc89cea88bc9380fb2e5",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCay5bkgAKCRDDWOcNd+r/VCLnAP9ES4jJWnbNBPnkgchK4+hT4Tb32bvpmWydCcKmLd3jxgEAlRdRbmsDbRphdn9Zvolg3fHWuI1Pg4/ZaY0if4vhuAw=",
+  "URL": "http://git-scm.com/",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1798200279",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "curl",
+    "expat",
+    "perl",
+    "perl-error",
+    "openssl",
+    "pcre2",
+    "zlib-ng"
+  ],
+  "OPTDEPENDS": [
+    "perl-mailtools: git send-email support",
+    "perl-authen-sasl: TLS support for git send-email",
+    "perl-io-socket-ssl: TLS support for git send-email"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "asciidoc",
+    "xmlto",
+    "linux-headers",
+    "rust"
+  ],
+  "REPO": "main"
+}

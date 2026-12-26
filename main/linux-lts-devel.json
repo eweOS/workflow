@@ -1,0 +1,35 @@
+{
+  "FILENAME": "linux-lts-devel-6.18.67-1-aarch64.pkg.tar.zst",
+  "NAME": "linux-lts-devel",
+  "BASE": "linux-lts",
+  "VERSION": "6.18.67-1",
+  "DESC": "Headers and scripts for building modules for the Linux LTS kernel",
+  "CSIZE": "38264204",
+  "ISIZE": "131111633",
+  "MD5SUM": "503765a429381e41749339448f2fac9a",
+  "SHA256SUM": "682ac468918a5911b953dd5a99722494762b5a4a6086dd07354fc11abc7e009c",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxjChAAKCRDDWOcNd+r/VPg7AQCCTxwY8KhwgBlM2klB95aTxJPx+pwUis0rwTDP5Sd9RAEAxJbGh6sHehp4qb1EZzDtLl2r6ACluXg544R96pC4kgo=",
+  "URL": "http://www.kernel.org",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796783306",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "pahole"
+  ],
+  "MAKEDEPENDS": [
+    "bison",
+    "flex",
+    "perl",
+    "python",
+    "libelf",
+    "linux-headers",
+    "rsync",
+    "lld",
+    "git",
+    "pahole"
+  ],
+  "REPO": "main"
+}

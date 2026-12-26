@@ -1,0 +1,30 @@
+{
+  "FILENAME": "ca-certificates-mozilla-3.135-1-aarch64.pkg.tar.zst",
+  "NAME": "ca-certificates-mozilla",
+  "BASE": "nss",
+  "VERSION": "3.135-1",
+  "DESC": "Mozilla's set of trusted CA certificates",
+  "CSIZE": "416953",
+  "ISIZE": "1042761",
+  "MD5SUM": "66ce8c7373aa29cc16fddbf823fa23af",
+  "SHA256SUM": "003d4dcd208285bbe9e24cafede65b61fef28e2b2e0c8d703802c33af2be0845",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydn9gAKCRDDWOcNd+r/VLbwAP9lT8JzhiRVYMUqBNX+6wKV4wUX28VShtfAITp0Y5V2ggD+JTloHkRQBXOoMYcbucaJ9arpW10tOVf//d1vR0lkwQ8=",
+  "URL": "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS",
+  "LICENSE": [
+    "MPL-2.0"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797744653",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "ca-certificates-utils>=20181109-3"
+  ],
+  "MAKEDEPENDS": [
+    "linux-headers",
+    "perl",
+    "python",
+    "gyp",
+    "git"
+  ],
+  "REPO": "main"
+}

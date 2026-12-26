@@ -1,0 +1,35 @@
+{
+  "FILENAME": "mutt-2.5.0-1-aarch64.pkg.tar.zst",
+  "NAME": "mutt",
+  "BASE": "mutt",
+  "VERSION": "2.5.0-1",
+  "DESC": "The Mutt E-mail Client.",
+  "CSIZE": "2226233",
+  "ISIZE": "8747180",
+  "MD5SUM": "ebfbd85de928c965ad2f266592e4901c",
+  "SHA256SUM": "495aab505abd93b7db755b5656080b5f738676d5c42ffacb38f27b928d0b3540",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydovQAKCRDDWOcNd+r/VIoRAQDeJEFNo/DkBQ1gFafsXPZ7jzGQJrVdPhGB+T4p0cZeygD/VTU5E33GoR0P6wEVbEm6bLwDIuJIBFVKkyLd4/JqPw4=",
+  "URL": "http://www.mutt.org/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797744869",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "ncurses",
+    "sqlite",
+    "zlib-ng",
+    "openssl",
+    "libsasl",
+    "gdbm",
+    "libidn2",
+    "gpgme",
+    "libgpg-error"
+  ],
+  "OPTDEPENDS": [
+    "perl: for smime_keys",
+    "python: for mutt_oauth2.py and markdown2html"
+  ],
+  "REPO": "main"
+}

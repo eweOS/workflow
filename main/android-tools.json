@@ -1,0 +1,42 @@
+{
+  "FILENAME": "android-tools-37.0.1-1-aarch64.pkg.tar.zst",
+  "NAME": "android-tools",
+  "BASE": "android-tools",
+  "VERSION": "37.0.1-1",
+  "DESC": "Android platform tools",
+  "CSIZE": "2258221",
+  "ISIZE": "5582334",
+  "MD5SUM": "f03bcee9bd0ca641099976537899d766",
+  "SHA256SUM": "e94873fc217e98bcafe22b3ad17647108e42d47cd2659007f9ae2026ed281353",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayaitwAKCRDDWOcNd+r/VEPhAQDml++RqXIjk6fQNqSNBKrOPBCPNZASaMl+wGqc3BMWkQD/anVMBJeWKQQn10XUntwNMQ2ZB7obgfkG2drJI30PngI=",
+  "URL": "http://tools.android.com/",
+  "LICENSE": [
+    "Apache-2.0",
+    "MIT"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797694073",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "brotli",
+    "fmt",
+    "libusb",
+    "pcre2",
+    "protobuf",
+    "zstd",
+    "python",
+    "abseil-cpp"
+  ],
+  "OPTDEPENDS": [
+    "python: mkbootimg, unpack_bootimg and repack_bootimg support"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "go",
+    "googletest",
+    "perl",
+    "linux-headers",
+    "bsd-compat-headers"
+  ],
+  "REPO": "main"
+}

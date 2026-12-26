@@ -1,0 +1,36 @@
+{
+  "FILENAME": "hdf5-2.3.0-1-aarch64.pkg.tar.zst",
+  "NAME": "hdf5",
+  "BASE": "hdf5",
+  "VERSION": "2.3.0-1",
+  "DESC": "HDF5 scientific data model implementation",
+  "CSIZE": "2949702",
+  "ISIZE": "12534400",
+  "MD5SUM": "1ce560016b146a653c44641ad36e11ff",
+  "SHA256SUM": "19b230025440c3cc1ace42ff3ec1198cd57f41086f54c7706f83bb6d27682ef3",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqT9gAKCRDDWOcNd+r/VKveAP9sp5CLCIH9+ghgyuUQvHCYylSfhz941rsVO0pYPVaUOAEAhy72IjcStTTEvl93aQdXY/wbqQIkSvsoFpOpgTjHrAs=",
+  "URL": "https://www.hdfgroup.org/solutions/hdf5/",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797952176",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libhdf5.so",
+    "libhdf5_hl_f90cstub.so",
+    "libhdf5_f90cstub.so",
+    "libhdf5_hl_fortran.so",
+    "libhdf5_fortran.so",
+    "libhdf5_tools.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "perl",
+    "flang"
+  ],
+  "REPO": "main"
+}

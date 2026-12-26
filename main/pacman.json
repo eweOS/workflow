@@ -1,0 +1,42 @@
+{
+  "FILENAME": "pacman-7.1.0-6-aarch64.pkg.tar.zst",
+  "NAME": "pacman",
+  "BASE": "pacman",
+  "VERSION": "7.1.0-6",
+  "DESC": "A library-based package manager with dependency support",
+  "CSIZE": "755696",
+  "ISIZE": "3624175",
+  "MD5SUM": "8a7e8b8e647acb50a7b8cd70b44e0ce7",
+  "SHA256SUM": "8d31cd542ced27fcebf5ccfbdea9e0ff53676240654d4d08592d36729316023e",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaygKWwAKCRDDWOcNd+r/VEs0AQC2/6oKmuHNlzK9XHX9/vM0yUtIDF8SNcPQuZJQwKVY3AEAs/CDgVZ2GLVC88Cepq/iS30ZVaCu6cV7qEwdQfRp9g8=",
+  "URL": "https://www.archlinux.org/pacman/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797786263",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "bash",
+    "libalpm=7.1.0",
+    "fakeroot",
+    "pacman-mirrorlist"
+  ],
+  "PROVIDES": [
+    "makepkg"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "libarchive",
+    "openssl",
+    "ninja",
+    "acl",
+    "curl",
+    "xz",
+    "gpgme"
+  ],
+  "CHECKDEPENDS": [
+    "python"
+  ],
+  "REPO": "main"
+}

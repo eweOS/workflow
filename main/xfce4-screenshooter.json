@@ -1,0 +1,38 @@
+{
+  "FILENAME": "xfce4-screenshooter-1.11.4-1-aarch64.pkg.tar.zst",
+  "NAME": "xfce4-screenshooter",
+  "BASE": "xfce4-screenshooter",
+  "VERSION": "1.11.4-1",
+  "DESC": "An application to take screenshots",
+  "GROUPS": [
+    "xfce4-goodies"
+  ],
+  "CSIZE": "184959",
+  "ISIZE": "773656",
+  "MD5SUM": "ee468054409f49a6e03f1cf0de29b6d8",
+  "SHA256SUM": "6ef1fbd7c9d7386698eefc4e5413b2a02d9a681187c066e94f9da63379664204",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxgOTgAKCRDDWOcNd+r/VB6YAQDElPi04Gyq/CZ/Jp8VHnBeXvr1RywCpgZzenDMOSqfpgD+OWVGjG5g//CyFeTm0o0voFFJWUfEzCp1NwHk/93cEwU=",
+  "URL": "https://docs.xfce.org/apps/xfce4-screenshooter/start",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796738660",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "xfce4-panel",
+    "hicolor-icon-theme"
+  ],
+  "OPTDEPENDS": [
+    "curl: upload screenshots to Imgur",
+    "jq: upload screenshots to Imgur",
+    "xclip: upload screenshots to Imgur",
+    "zenity: upload screenshots to Imgur"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "xfce4-dev-tools",
+    "wayland-protocols"
+  ],
+  "REPO": "main"
+}

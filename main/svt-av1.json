@@ -1,0 +1,33 @@
+{
+  "FILENAME": "svt-av1-4.3.0-1-aarch64.pkg.tar.zst",
+  "NAME": "svt-av1",
+  "BASE": "svt-av1",
+  "VERSION": "4.3.0-1",
+  "DESC": "Scalable Video Technology AV1 encoder and decoder",
+  "CSIZE": "1554661",
+  "ISIZE": "3250396",
+  "MD5SUM": "bdc9c072a72bdee4d809883acdb08877",
+  "SHA256SUM": "7b185acf36b89ca8208635d0572c4310318a7dd608260c00522ce95cbd30867c",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqD3AAKCRDDWOcNd+r/VJguAP9boG1723j+0DEc9Uy7Ygt3EWH4AwonS6yXpyxYga060AD8DxcUuCfwWlpTZjkDSqNgAhbeAqck10udhgG6szruYgg=",
+  "URL": "https://gitlab.com/AOMediaCodec/SVT-AV1",
+  "LICENSE": [
+    "BSD-3-Clause-Clear",
+    "LicenseRef-AOMPL-1.0"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797948427",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libSvtAv1Enc.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "git",
+    "nasm",
+    "ninja"
+  ],
+  "REPO": "main"
+}
