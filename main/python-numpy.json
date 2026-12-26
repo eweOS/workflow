@@ -1,0 +1,41 @@
+{
+  "FILENAME": "python-numpy-2.5.5-1-x86_64.pkg.tar.zst",
+  "NAME": "python-numpy",
+  "BASE": "python-numpy",
+  "VERSION": "2.5.5-1",
+  "DESC": "Scientific tools for Python",
+  "CSIZE": "9891274",
+  "ISIZE": "47434023",
+  "MD5SUM": "173c7658a620c066695026d95e4dc1f5",
+  "SHA256SUM": "98e049ac56368023a0ed103521d0ba71cca6498b8b257b169de2cd6ed94ff0e6",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw/cBAAKCRDDWOcNd+r/VBt2AQC+sbjGxa/QHM+6yfpE5vjvkaUugeXnqT/bK1JgNb+58gD8CnNkqioFpahdvl2w+r/dv4LPfh0oEAv9iDo5VvjAjAU=",
+  "URL": "https://www.numpy.org/",
+  "LICENSE": [
+    "custom"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796201178",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "cblas",
+    "lapack",
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "blas-openblas: faster linear algebra"
+  ],
+  "MAKEDEPENDS": [
+    "python-build",
+    "python-installer",
+    "meson-python",
+    "cmake",
+    "flang",
+    "cython",
+    "linux-uapi-headers"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest",
+    "python-hypothesis"
+  ],
+  "REPO": "main"
+}

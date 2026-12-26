@@ -1,0 +1,36 @@
+{
+  "FILENAME": "hdf5-2.3.0-1-x86_64.pkg.tar.zst",
+  "NAME": "hdf5",
+  "BASE": "hdf5",
+  "VERSION": "2.3.0-1",
+  "DESC": "HDF5 scientific data model implementation",
+  "CSIZE": "3332636",
+  "ISIZE": "12762682",
+  "MD5SUM": "cf3052185c3aca311ce14d5eaf91555c",
+  "SHA256SUM": "542c14c553a76aaada91eb5b516164921664223f51fd28a15c33b85840d116c5",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqTxAAKCRDDWOcNd+r/VIXHAQDE7cXib1/iRqSqzj2ocuYi5QVAC+Om26lJ1oApF6BInQD/X/eMdh0zD//MjHwz0Zq7yqN1ZLuKMdkPtGV+ioTXOgc=",
+  "URL": "https://www.hdfgroup.org/solutions/hdf5/",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797952172",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libhdf5.so",
+    "libhdf5_hl_f90cstub.so",
+    "libhdf5_f90cstub.so",
+    "libhdf5_hl_fortran.so",
+    "libhdf5_fortran.so",
+    "libhdf5_tools.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "perl",
+    "flang"
+  ],
+  "REPO": "main"
+}

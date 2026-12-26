@@ -1,0 +1,47 @@
+{
+  "FILENAME": "fluidsynth-2.6.4-1-x86_64.pkg.tar.zst",
+  "NAME": "fluidsynth",
+  "BASE": "fluidsynth",
+  "VERSION": "2.6.4-1",
+  "DESC": "A real-time software synthesizer based on the SoundFont 2 specifications",
+  "GROUPS": [
+    "pro-audio"
+  ],
+  "CSIZE": "325838",
+  "ISIZE": "734229",
+  "MD5SUM": "c2c68c1a98f9aa9d1e15cb0cf86c5379",
+  "SHA256SUM": "dd99ba39b59eb4cd7b18809231cb00ea98d48ee73cb4d6bcf7e03b67f37aafc7",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaya2MAAKCRDDWOcNd+r/VEMAAQC8qn331UGruejERuWOq9pfz1+WmfvEydzgFFrg8hsMBgEAizEEdYBv630uR4ey7qOU8cgGcPsuBYl5fTRX9zz7eQ4=",
+  "URL": "https://www.fluidsynth.org/",
+  "LICENSE": [
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797699151",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "sdl2",
+    "alsa-lib",
+    "dbus",
+    "glib2",
+    "pipewire",
+    "libpulse",
+    "libsndfile",
+    "readline"
+  ],
+  "PROVIDES": [
+    "libfluidsynth.so",
+    "soundfont-synthesizer"
+  ],
+  "MAKEDEPENDS": [
+    "alsa-lib",
+    "cmake",
+    "dbus",
+    "glib2",
+    "pipewire",
+    "libpulse",
+    "libsndfile",
+    "readline"
+  ],
+  "REPO": "main"
+}

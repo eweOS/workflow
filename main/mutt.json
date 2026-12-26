@@ -1,0 +1,35 @@
+{
+  "FILENAME": "mutt-2.5.0-1-x86_64.pkg.tar.zst",
+  "NAME": "mutt",
+  "BASE": "mutt",
+  "VERSION": "2.5.0-1",
+  "DESC": "The Mutt E-mail Client.",
+  "CSIZE": "2241765",
+  "ISIZE": "8729908",
+  "MD5SUM": "d551faaa23e838e68afe9e28771fbfd9",
+  "SHA256SUM": "d5fbc6759bb4c20e145a5fcdce9b11d4060443318fa57059622c96722d401b74",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydnvgAKCRDDWOcNd+r/VFJBAQDLeDhMa5MytJYf2sJ0qp0PgAXD2bUnN/ey1fsmvC5ZpgEA64L9sm1r32oyp+TDIwi/VS15UrUw3ULe2f/CvQj1AQ8=",
+  "URL": "http://www.mutt.org/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797744606",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "ncurses",
+    "sqlite",
+    "zlib-ng",
+    "openssl",
+    "libsasl",
+    "gdbm",
+    "libidn2",
+    "gpgme",
+    "libgpg-error"
+  ],
+  "OPTDEPENDS": [
+    "perl: for smime_keys",
+    "python: for mutt_oauth2.py and markdown2html"
+  ],
+  "REPO": "main"
+}
