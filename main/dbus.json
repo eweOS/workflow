@@ -1,0 +1,38 @@
+{
+  "FILENAME": "dbus-1.16.6-3-loongarch64.pkg.tar.zst",
+  "NAME": "dbus",
+  "BASE": "dbus",
+  "VERSION": "1.16.6-3",
+  "DESC": "Freedesktop.org message bus system",
+  "CSIZE": "503654",
+  "ISIZE": "1479091",
+  "MD5SUM": "f6d12a759e19e97f2a1bc68fd391e680",
+  "SHA256SUM": "fda4d27e266c6335c560b70dc4cc59a5d9a8fe9ecc1786dc4cc14a0c37a194d4",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqZjAAKCRDDWOcNd+r/VIQxAQCGLdKg+44kugARGrdxgsW5CIs2nMxDXsHqiKgPdl/tLAEAw75xnqy7lsrvtOwgdZm6E1q0hYfEepXuJfjFvrywJQE=",
+  "URL": "https://wiki.freedesktop.org/www/Software/dbus/",
+  "LICENSE": [
+    "GPL-2.0-or-later",
+    "custom"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797953995",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "musl",
+    "expat",
+    "glib"
+  ],
+  "PROVIDES": [
+    "libdbus",
+    "libdbus-1.so"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "linux-headers",
+    "meson",
+    "ninja",
+    "libxslt",
+    "docbook-xsl"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,39 @@
+{
+  "FILENAME": "python-pytest-xdist-3.9.0-1-any.pkg.tar.zst",
+  "NAME": "python-pytest-xdist",
+  "BASE": "python-pytest-xdist",
+  "VERSION": "3.9.0-1",
+  "DESC": "py.test xdist plugin for distributed testing and loop-on-failing modes",
+  "CSIZE": "113942",
+  "ISIZE": "542062",
+  "MD5SUM": "a0469017305df630573cb803f8de6e22",
+  "SHA256SUM": "b52584ec85f2e01cb642706a8167dfe7b247913c4d76ae6a1d97087981242f60",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayad4AAKCRDDWOcNd+r/VDj9AP9w1Puk9p9T3PyRQsHsFE6Pij7CjLAbyz9lXOiojEFP2AD+JZsUus7wZnEly7NaRAmlnun2IHmcplwtDLuB+Xgwewo=",
+  "URL": "https://github.com/pytest-dev/pytest-xdist",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1797692841",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "python-execnet",
+    "python-pytest",
+    "python-pluggy"
+  ],
+  "OPTDEPENDS": [
+    "python-psutil: for logical CPU count detection"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "python-build",
+    "python-installer",
+    "python-setuptools-scm",
+    "python-wheel"
+  ],
+  "CHECKDEPENDS": [
+    "python-filelock",
+    "python-psutil"
+  ],
+  "REPO": "main"
+}

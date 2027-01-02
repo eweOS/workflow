@@ -1,0 +1,37 @@
+{
+  "FILENAME": "python-gobject-3.58.1-1-loongarch64.pkg.tar.zst",
+  "NAME": "python-gobject",
+  "BASE": "python-gobject",
+  "VERSION": "3.58.1-1",
+  "DESC": "Python bindings for GLib/GObject/GIO/GTK",
+  "CSIZE": "343271",
+  "ISIZE": "1502252",
+  "MD5SUM": "43daaeb43c50b1a8c2648469f28ee24a",
+  "SHA256SUM": "87115babca75735aa1a458c61e2d7ffccbeecb4a78d439db5eb1995f95a02542",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw/a4AAKCRDDWOcNd+r/VNuKAQDs4jWkN2zUCnuQEtCS9muzWYrlffQh0PV0Am4Ni8HQ7wEAnIPstOM0jRAGTtg1F32F3G06FsCvrbmAq8xhrRK/6AA=",
+  "URL": "https://pygobject.gnome.org/",
+  "LICENSE": [
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796201154",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "gobject-introspection-runtime",
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "cairo: Cairo bindings"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "gobject-introspection",
+    "meson",
+    "python-cairo",
+    "python-setuptools"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,43 @@
+{
+  "FILENAME": "libalpm-7.1.0-6-loongarch64.pkg.tar.zst",
+  "NAME": "libalpm",
+  "BASE": "pacman",
+  "VERSION": "7.1.0-6",
+  "DESC": "Arch Linux package management library",
+  "CSIZE": "296388",
+  "ISIZE": "1229801",
+  "MD5SUM": "750284824f1e87e8f4157589c1b7c8d2",
+  "SHA256SUM": "55a15625f9137faf22313d7ccad2a017bb237e1322aa54e0633d9fb708e80b53",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaygKTgAKCRDDWOcNd+r/VC+VAQCsb8lQEevYojGX7f4LWXojBXq6OHkxrYLlvdA/pLCQQwEApUJyBRRRLBQTGVVGpmbP18lucfBMMz0WNRKzWg4k7g8=",
+  "URL": "https://www.archlinux.org/pacman/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797786258",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "libarchive",
+    "curl",
+    "gettext",
+    "gpgme",
+    "openssl"
+  ],
+  "PROVIDES": [
+    "libalpm.so"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "libarchive",
+    "openssl",
+    "ninja",
+    "acl",
+    "curl",
+    "xz",
+    "gpgme"
+  ],
+  "CHECKDEPENDS": [
+    "python"
+  ],
+  "REPO": "main"
+}

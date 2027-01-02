@@ -1,0 +1,37 @@
+{
+  "FILENAME": "sdl2-compat-2.32.76-1-loongarch64.pkg.tar.zst",
+  "NAME": "sdl2-compat",
+  "BASE": "sdl2-compat",
+  "VERSION": "2.32.76-1",
+  "DESC": "An SDL2 compatibility layer that uses SDL3 behind the scenes",
+  "CSIZE": "598632",
+  "ISIZE": "3382539",
+  "MD5SUM": "8dd1304a2bd24982169d7410f38ac5b7",
+  "SHA256SUM": "1ad5e4815d8bb149c24c8237fdeef2ca940d0a6a4ba3d750c6612a43b906d91f",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayae6AAKCRDDWOcNd+r/VDGJAP49HqROsbS5oOnMRJbpOj1xp78zNr8MC++DU3EgCcyXYQEA0kSvydYFbKEGneydLagvfAGzg5mlNSsytgq3Cxy68QU=",
+  "URL": "https://github.com/libsdl-org/sdl2-compat",
+  "LICENSE": [
+    "Zlib"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797693226",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "REPLACES": [
+    "sdl2"
+  ],
+  "DEPENDS": [
+    "musl",
+    "sdl3"
+  ],
+  "CONFLICTS": [
+    "sdl2"
+  ],
+  "PROVIDES": [
+    "sdl2=2.32.76"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "ninja"
+  ],
+  "REPO": "main"
+}

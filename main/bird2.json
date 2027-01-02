@@ -1,0 +1,35 @@
+{
+  "FILENAME": "bird2-2.20.1-1-loongarch64.pkg.tar.zst",
+  "NAME": "bird2",
+  "BASE": "bird2",
+  "VERSION": "2.20.1-1",
+  "DESC": "RIP, OSPF, BGP, MPLS, BFD, Babel routing daemon",
+  "CSIZE": "507698",
+  "ISIZE": "1298080",
+  "MD5SUM": "8b6a0889a6d44df4805f3eb84f3a2224",
+  "SHA256SUM": "a42e2b6fbc8802597e4d41e9e7cf94d3ebd793555c1d4a9f2c448c63d48a697b",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxdtLwAKCRDDWOcNd+r/VLe2AQDi8dSqdhO/oFRpko1HFRaMXBwG10N5cf24FvTHiR9NmQEAjs9g7L/ij2IHOND2DJ/NKZQDKkfL/xwIuA8hK+9+Wgg=",
+  "URL": "https://bird.nic.cz/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796697401",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "musl",
+    "readline",
+    "ncurses",
+    "libssh2"
+  ],
+  "CONFLICTS": [
+    "bird"
+  ],
+  "PROVIDES": [
+    "bird"
+  ],
+  "MAKEDEPENDS": [
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

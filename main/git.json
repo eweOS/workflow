@@ -1,0 +1,41 @@
+{
+  "FILENAME": "git-2.98.0-1-loongarch64.pkg.tar.zst",
+  "NAME": "git",
+  "BASE": "git",
+  "VERSION": "2.98.0-1",
+  "DESC": "the fast distributed version control system",
+  "CSIZE": "16420283",
+  "ISIZE": "42819432",
+  "MD5SUM": "885fe565bead1fc9ac7dec3421bbd75e",
+  "SHA256SUM": "9f1bb104ddc2c5a016a3230c450ef089c3d136d872a7f2a4dbdd55873c471624",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCay5bZQAKCRDDWOcNd+r/VNBAAQDBMQdKHBEqPNKXrxw6aY7YDvFbdtW+0j7mqKZZp2GiQQD8CfhzKIxIIectMN73PXfCMf5+1acjRsTWa8OQTw8aWgE=",
+  "URL": "http://git-scm.com/",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1798200198",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "curl",
+    "expat",
+    "perl",
+    "perl-error",
+    "openssl",
+    "pcre2",
+    "zlib-ng"
+  ],
+  "OPTDEPENDS": [
+    "perl-mailtools: git send-email support",
+    "perl-authen-sasl: TLS support for git send-email",
+    "perl-io-socket-ssl: TLS support for git send-email"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "asciidoc",
+    "xmlto",
+    "linux-headers",
+    "rust"
+  ],
+  "REPO": "main"
+}

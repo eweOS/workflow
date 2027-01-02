@@ -1,0 +1,41 @@
+{
+  "FILENAME": "gtk-doc-1.37.1-1-any.pkg.tar.zst",
+  "NAME": "gtk-doc",
+  "BASE": "gtk-doc",
+  "VERSION": "1.37.1-1",
+  "DESC": "Documentation tool for public library API",
+  "CSIZE": "527728",
+  "ISIZE": "3723848",
+  "MD5SUM": "99bec1fa60afc97dc6f28e07bfc4de10",
+  "SHA256SUM": "c08daca048d49016063d13511f1979ff37f89df138bb46a3d06fd76c504e53a6",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxJsewAKCRDDWOcNd+r/VJu3AQDHFYY7zsKofGiJuH0+hitawgdinZEoOOVHPTojyl8h/QEA1xuV2r1M5YLpCTq8oJu8REFeDpzwUnyhWRtuMB5qtQQ=",
+  "URL": "https://www.gtk.org/gtk-doc/",
+  "LICENSE": [
+    "GFDL-1.1-or-later",
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1796369512",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "docbook-xml",
+    "docbook-xsl",
+    "glib2",
+    "glib2-docs",
+    "python-lxml",
+    "python-pygments"
+  ],
+  "OPTDEPENDS": [
+    "dblatex: PDF support"
+  ],
+  "MAKEDEPENDS": [
+    "yelp-tools",
+    "git",
+    "meson"
+  ],
+  "CHECKDEPENDS": [
+    "gtk3",
+    "python-parameterized"
+  ],
+  "REPO": "main"
+}

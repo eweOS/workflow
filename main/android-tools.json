@@ -1,0 +1,42 @@
+{
+  "FILENAME": "android-tools-37.0.1-1-loongarch64.pkg.tar.zst",
+  "NAME": "android-tools",
+  "BASE": "android-tools",
+  "VERSION": "37.0.1-1",
+  "DESC": "Android platform tools",
+  "CSIZE": "3662125",
+  "ISIZE": "13547494",
+  "MD5SUM": "1e6a095bb6cd4b50cfa3b291c8d8c8d2",
+  "SHA256SUM": "f75589e1596ebd55a0c9e339d76de7a6b6cf4e771668ba2929856338b7acfa94",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayahKAAKCRDDWOcNd+r/VNb4AQD9Ua2P8hb75rT8IFnd0dQUMpwv8Lzy6WxwpfXnLLDikgEAw2gEHrMM44To/GHQ4U7Bg6ytarP1Otg+qin0cDaIWws=",
+  "URL": "http://tools.android.com/",
+  "LICENSE": [
+    "Apache-2.0",
+    "MIT"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797693562",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "brotli",
+    "fmt",
+    "libusb",
+    "pcre2",
+    "protobuf",
+    "zstd",
+    "python",
+    "abseil-cpp"
+  ],
+  "OPTDEPENDS": [
+    "python: mkbootimg, unpack_bootimg and repack_bootimg support"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "go",
+    "googletest",
+    "perl",
+    "linux-headers",
+    "bsd-compat-headers"
+  ],
+  "REPO": "main"
+}

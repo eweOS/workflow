@@ -1,0 +1,32 @@
+{
+  "FILENAME": "libsrtp-2.8.3-1-loongarch64.pkg.tar.zst",
+  "NAME": "libsrtp",
+  "BASE": "libsrtp",
+  "VERSION": "2.8.3-1",
+  "DESC": "Library for SRTP (Secure Realtime Transport Protocol)",
+  "CSIZE": "47446",
+  "ISIZE": "160537",
+  "MD5SUM": "99f517a2b3b6a09037eaabc9ded7c38a",
+  "SHA256SUM": "a32d8d911edaf6acc0bd591f5b250c80a264b4e2404571ae577ad605d88b98b4",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxfUFQAKCRDDWOcNd+r/VGUsAP0fHIanscpsjs5GagItyIzqISU2s0+u8jWoG21lLUFXSQEAodQkWPqxu9wDiqIP7pFYcjhewpfxiNJKjCZUPKI0Qw4=",
+  "URL": "https://github.com/cisco/libsrtp",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796723728",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "musl",
+    "nss",
+    "libpcap"
+  ],
+  "PROVIDES": [
+    "libsrtp2.so"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "samurai"
+  ],
+  "REPO": "main"
+}

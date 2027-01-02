@@ -1,0 +1,39 @@
+{
+  "FILENAME": "libical-4.0.9-1-loongarch64.pkg.tar.zst",
+  "NAME": "libical",
+  "BASE": "libical",
+  "VERSION": "4.0.9-1",
+  "DESC": "Implementation of iCalendar protocols and data formats",
+  "CSIZE": "2583410",
+  "ISIZE": "37277847",
+  "MD5SUM": "448a71743e157b01cbd0a38271df66e8",
+  "SHA256SUM": "799814878dca6e4cad33a81dc0eb77cf193b0a597c73d0e20b0f09a65cf309fd",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxfT4wAKCRDDWOcNd+r/VGkBAP0UnmiCVWTdWmHVXPcEu7zheyf7ITk/iuvkge1Dc+0lyAD/RE25R0kcAFwrq4naSzEo2LiC27nwQscFv5Ff+w607AE=",
+  "URL": "https://github.com/libical/libical",
+  "LICENSE": [
+    "MPL-2.0 OR LGPL-2.1-only"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1796723648",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "glib2",
+    "icu",
+    "libxml2"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "git",
+    "gobject-introspection",
+    "gi-docgen",
+    "doxygen",
+    "gtk-doc",
+    "ninja",
+    "vala"
+  ],
+  "CHECKDEPENDS": [
+    "python-gobject",
+    "tzdata"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,30 @@
+{
+  "FILENAME": "ca-certificates-mozilla-3.135-1-loongarch64.pkg.tar.zst",
+  "NAME": "ca-certificates-mozilla",
+  "BASE": "nss",
+  "VERSION": "3.135-1",
+  "DESC": "Mozilla's set of trusted CA certificates",
+  "CSIZE": "416994",
+  "ISIZE": "1042761",
+  "MD5SUM": "1c9cabc5722a125890632ea291b9ba6f",
+  "SHA256SUM": "125b4bb49d7d49d4522897c2f0e48c1ebb8093dc00a93a114908e4d9f3fc195d",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydnUAAKCRDDWOcNd+r/VBx2AQC8/F4kDCHGjYBkiaJPNFW/VR9zldXFk55XoQ039rXKhgD5AawBsjGQuy4C+Y4o2ycXXKPA9HYHWsOksgdXdp/xlAg=",
+  "URL": "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS",
+  "LICENSE": [
+    "MPL-2.0"
+  ],
+  "ARCH": "loongarch64",
+  "BUILDDATE": "1797744497",
+  "PACKAGER": "eweos-loong64-3a6000worker1 <abuild@eweos-loong64-3a6000worker1>",
+  "DEPENDS": [
+    "ca-certificates-utils>=20181109-3"
+  ],
+  "MAKEDEPENDS": [
+    "linux-headers",
+    "perl",
+    "python",
+    "gyp",
+    "git"
+  ],
+  "REPO": "main"
+}
