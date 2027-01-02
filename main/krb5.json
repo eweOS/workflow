@@ -1,0 +1,41 @@
+{
+  "FILENAME": "krb5-1.22.5-1-riscv64.pkg.tar.zst",
+  "NAME": "krb5",
+  "BASE": "krb5",
+  "VERSION": "1.22.5-1",
+  "DESC": "The Kerberos network authentication system",
+  "CSIZE": "1461758",
+  "ISIZE": "4015563",
+  "MD5SUM": "4a197e8125a6dc87739b7b60b1167583",
+  "SHA256SUM": "ebec62a1065184b9a3bed547e88091b75b3f621fb3b7d613dbf9e477166fcccb",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayah4gAKCRDDWOcNd+r/VOBBAQDYbP9mhsiuaVaCgfkF4USEvENALpwlrArcoKgHP8S9zwEA1eg5/MCwcfDCECvAM2kcPBUx6PH5KBpC3HiQAdNKYAs=",
+  "URL": "https://web.mit.edu/kerberos/",
+  "LICENSE": [
+    "custom"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797693800",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "musl",
+    "libverto",
+    "e2fsprogs",
+    "openssl"
+  ],
+  "PROVIDES": [
+    "libgssapi_krb5.so",
+    "libgssrpc.so",
+    "libk5crypto.so",
+    "libkadm5clnt_mit.so",
+    "libkadm5srv_mit.so",
+    "libkdb5.so",
+    "libkdb_ldap.so",
+    "libkrad.so",
+    "libkrb5.so",
+    "libkrb5support.so"
+  ],
+  "MAKEDEPENDS": [
+    "perl"
+  ],
+  "REPO": "main"
+}

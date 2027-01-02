@@ -1,0 +1,32 @@
+{
+  "FILENAME": "catch2-3.16.1-1-riscv64.pkg.tar.zst",
+  "NAME": "catch2",
+  "BASE": "catch2",
+  "VERSION": "3.16.1-1",
+  "DESC": "A modern, C++-native, test framework for unit-tests, TDD and BDD",
+  "CSIZE": "460815",
+  "ISIZE": "1524675",
+  "MD5SUM": "63f0eafdf4a98a87061949c9c029204f",
+  "SHA256SUM": "47d61307fc58b9c0f3d348fa213e7fcdb6b3271fc107c10f651ad29a9b56c685",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxklaQAKCRDDWOcNd+r/VFMEAQDmYeYchwZ0Fi0LOm0waFAW7q0znX3V5Iw/Q8HRgyJAqQD/aIv3iqnfGpSEXcBnffqMjJVuu4uKpl5YZBybkqfhLgI=",
+  "URL": "https://github.com/catchorg/Catch2",
+  "LICENSE": [
+    "BSL-1.0"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796809672",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "llvm-libs",
+    "musl"
+  ],
+  "PROVIDES": [
+    "libCatch2.so=3.16.1-64",
+    "libCatch2Main.so=3.16.1-64"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "python"
+  ],
+  "REPO": "main"
+}

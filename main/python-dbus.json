@@ -1,0 +1,35 @@
+{
+  "FILENAME": "python-dbus-1.5.1-1-riscv64.pkg.tar.zst",
+  "NAME": "python-dbus",
+  "BASE": "python-dbus",
+  "VERSION": "1.5.1-1",
+  "DESC": "Python bindings for D-Bus",
+  "CSIZE": "142396",
+  "ISIZE": "618707",
+  "MD5SUM": "d7e7126de69c261448be68d202a4d485",
+  "SHA256SUM": "a2b09ee6866c68578864f1cc9f021e061e61adbb5b734535ca9d8e62ca93c604",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw/wCwAKCRDDWOcNd+r/VLZDAQDO1xYdKNF5hwjd4VouiHHqNkjNAbOqhzz6repFfWxRggEA1pWtimqeOcbGkRLQw36tAjyMYkfpiaY3S8UiqRLeFgE=",
+  "URL": "https://www.freedesktop.org/wiki/Software/dbus/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796206569",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "dbus",
+    "glib2",
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "python-gobject: D-Bus services via PyGI"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "meson",
+    "python-pyproject-metadata",
+    "python-tomli",
+    "python-gobject"
+  ],
+  "REPO": "main"
+}

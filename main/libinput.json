@@ -1,0 +1,35 @@
+{
+  "FILENAME": "libinput-1.33.1-1-riscv64.pkg.tar.zst",
+  "NAME": "libinput",
+  "BASE": "libinput",
+  "VERSION": "1.33.1-1",
+  "DESC": "Input device management and event handling library",
+  "CSIZE": "415772",
+  "ISIZE": "1463970",
+  "MD5SUM": "832051ffbc2911beb0cbc765ff81e3ff",
+  "SHA256SUM": "146599a42a344ec48da677912369ed7817b710e5c225c709b693302240064a90",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayahcwAKCRDDWOcNd+r/VO4tAP9y9D4IwdbWjXMS1B9cIAEYNB1bdPDaPyYK29Poyh/3BAD/dhVG3RzFlgAq+NPFbh0mNcHCYGdy0hLFh45REkULkQQ=",
+  "URL": "https://gitlab.freedesktop.org/libinput",
+  "LICENSE": [
+    "custom:X11"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797693784",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "libudev",
+    "libevdev",
+    "mtdev",
+    "lua54"
+  ],
+  "MAKEDEPENDS": [
+    "meson",
+    "wayland-protocols",
+    "check",
+    "linux-headers"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest"
+  ],
+  "REPO": "main"
+}

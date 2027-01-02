@@ -1,0 +1,44 @@
+{
+  "FILENAME": "python-mako-1.4.3-1-any.pkg.tar.zst",
+  "NAME": "python-mako",
+  "BASE": "python-mako",
+  "VERSION": "1.4.3-1",
+  "DESC": "A template library written in Python.",
+  "CSIZE": "211606",
+  "ISIZE": "1014489",
+  "MD5SUM": "10b3952e1fdf574cd8e88054e9dfd95d",
+  "SHA256SUM": "156afe38f43563dba879c94e4ccee9f1d2d45868fd1f65b2c5e197125a391687",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw5iiQAKCRDDWOcNd+r/VCDIAP9tf38VLzUYFFhWo0Ox75PCIyy5doUmh+LVkMfr6L6tfQD/Tw1PtRofbkWuy8Ocqt9daJoLNGXNdQiAH3OJD+Vj3w8=",
+  "URL": "https://pypi.org/project/Mako/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1796104805",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "python",
+    "python-markupsafe"
+  ],
+  "OPTDEPENDS": [
+    "python-babel: for i18n features",
+    "python-beaker: for caching support",
+    "python-dogpile.cache: for caching support",
+    "python-pygments: for syntax highlighting"
+  ],
+  "MAKEDEPENDS": [
+    "python-wheel",
+    "python-installer",
+    "python-build",
+    "python-setuptools"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest",
+    "python-babel",
+    "python-beaker",
+    "python-dogpile.cache",
+    "python-pygments",
+    "python-pytest"
+  ],
+  "REPO": "main"
+}

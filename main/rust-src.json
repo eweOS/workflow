@@ -1,0 +1,33 @@
+{
+  "FILENAME": "rust-src-1.100.0-2-riscv64.pkg.tar.zst",
+  "NAME": "rust-src",
+  "BASE": "rust",
+  "VERSION": "1.100.0-2",
+  "DESC": "Source code for the Rust standard library",
+  "CSIZE": "9230198",
+  "ISIZE": "73351453",
+  "MD5SUM": "b460d0a6ae9cc2e35fdf5be4ba46af17",
+  "SHA256SUM": "772b2a706922a89a3a80520b9e5d04954990b079314639c8c117f9311038c78a",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxN5sQAKCRDDWOcNd+r/VPYYAP40uIAi+Kml9QgQ645oWtUjGavdk84DxsoRWMCkUcRRawEAlZtWCDLUN5lbtXSoY7wZU1KYxxoIWifCz64CBKxQUgI=",
+  "URL": "https://www.rust-lang.org/",
+  "LICENSE": [
+    "MIT OR Apache-2.0"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796428605",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "rust"
+  ],
+  "MAKEDEPENDS": [
+    "rust",
+    "llvm-devel",
+    "libffi",
+    "perl",
+    "python",
+    "cmake",
+    "ninja",
+    "musl-static"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,39 @@
+{
+  "FILENAME": "tor-0.4.9.18-1-riscv64.pkg.tar.zst",
+  "NAME": "tor",
+  "BASE": "tor",
+  "VERSION": "0.4.9.18-1",
+  "DESC": "Anonymizing overlay network.",
+  "CSIZE": "6257245",
+  "ISIZE": "31171140",
+  "MD5SUM": "2fb08df08b7b8b506b7b7b1cb67e81b3",
+  "SHA256SUM": "38d082e892b2210b96cd26361054189289b6aa942cc40524baf9a5ca1328bae7",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxkkQwAKCRDDWOcNd+r/VPh5AP9nwugpOZeYoZfPDeolMfyI1rHgSlYPtN/R6hiQeedaNQEA/oSZxTQtqMUuWHBUClGJyMMWMy+zy+YVuLdLaquGMgo=",
+  "URL": "https://www.torproject.org/download/tor/",
+  "LICENSE": [
+    "BSD-3-Clause",
+    "LGPL-3.0-only",
+    "MIT"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796809638",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "bash",
+    "libcap",
+    "openssl",
+    "libevent",
+    "liblzma.so",
+    "libseccomp.so",
+    "libz.so",
+    "libzstd.so"
+  ],
+  "OPTDEPENDS": [
+    "torsocks: for torify"
+  ],
+  "MAKEDEPENDS": [
+    "ca-certificates",
+    "autoconf"
+  ],
+  "REPO": "main"
+}

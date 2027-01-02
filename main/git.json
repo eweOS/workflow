@@ -1,0 +1,41 @@
+{
+  "FILENAME": "git-2.98.0-1-riscv64.pkg.tar.zst",
+  "NAME": "git",
+  "BASE": "git",
+  "VERSION": "2.98.0-1",
+  "DESC": "the fast distributed version control system",
+  "CSIZE": "16618371",
+  "ISIZE": "39199616",
+  "MD5SUM": "05f8f34a01dee215e46062e818f3ab9e",
+  "SHA256SUM": "884434f3e715d136f819baa17c3215b695cc3bb9ecb61c33ed5bc3e81b92b33b",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCay5dOAAKCRDDWOcNd+r/VAJmAP4wsHXWDEARylGPdqTEAbZ0Hp7sNnlveKHZkX+Tzc8H/gD/RrO2OxY6rCRZ7JGiMDB7FhNtn/whVZVsfqabXmuiEQw=",
+  "URL": "http://git-scm.com/",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1798200310",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "curl",
+    "expat",
+    "perl",
+    "perl-error",
+    "openssl",
+    "pcre2",
+    "zlib-ng"
+  ],
+  "OPTDEPENDS": [
+    "perl-mailtools: git send-email support",
+    "perl-authen-sasl: TLS support for git send-email",
+    "perl-io-socket-ssl: TLS support for git send-email"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "asciidoc",
+    "xmlto",
+    "linux-headers",
+    "rust"
+  ],
+  "REPO": "main"
+}

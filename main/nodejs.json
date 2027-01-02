@@ -1,0 +1,46 @@
+{
+  "FILENAME": "nodejs-26.15.1-1-riscv64.pkg.tar.zst",
+  "NAME": "nodejs",
+  "BASE": "nodejs",
+  "VERSION": "26.15.1-1",
+  "DESC": "JavaScript runtime",
+  "CSIZE": "21523695",
+  "ISIZE": "68321058",
+  "MD5SUM": "ae953f97747262a97e8b3fc3fd738248",
+  "SHA256SUM": "fb2b4a838cd47b5246b3fe84b7e20fc004b9b0813ae6391427e0884063496d74",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayszCwAKCRDDWOcNd+r/VBPDAP9+7cD8BBnDT10C5t96PhTZaPHOey3WGSsfADmt+Pf5kwEA/BsLxehwL0s9yPhnCJ3m8rQeu5o9ASU5ygS31nmq0Ak=",
+  "URL": "https://nodejs.org/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797990082",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "musl",
+    "llvm-libs",
+    "brotli",
+    "openssl",
+    "zlib",
+    "icu",
+    "libuv",
+    "libnghttp2",
+    "c-ares",
+    "ada-url",
+    "zstd",
+    "libffi",
+    "sqlite",
+    "simdutf",
+    "googletest"
+  ],
+  "OPTDEPENDS": [
+    "npm: package manager"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "python",
+    "ninja",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,34 @@
+{
+  "FILENAME": "python-tornado-6.6.2-1-riscv64.pkg.tar.zst",
+  "NAME": "python-tornado",
+  "BASE": "python-tornado",
+  "VERSION": "6.6.2-1",
+  "DESC": "open source version of the scalable, non-blocking web server and tools",
+  "CSIZE": "1413553",
+  "ISIZE": "7270506",
+  "MD5SUM": "d614e512b7854aa2f81de1fc2a84bf20",
+  "SHA256SUM": "69128ba3a2df254679d9ae9f63ef7d85aaf10b45d6f78254fc62ed91c6553a97",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxojowAKCRDDWOcNd+r/VKqyAP9gv2HZQwoqGSSmPvkNO7HtmuJulR60peOC9cu9qZK3OAD/XpYwdjjAuggNX1LgAvX//UR/ehpjce8QVN8mh3gpzAQ=",
+  "URL": "https://www.tornadoweb.org/",
+  "LICENSE": [
+    "Apache-2.0"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796874892",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "python-pycurl: for tornado.curl_httpclient",
+    "python-pycares: an alternative non-blocking DNS resolver",
+    "python-twisted: for tornado.platform.twisted"
+  ],
+  "MAKEDEPENDS": [
+    "python-build",
+    "python-installer",
+    "python-setuptools",
+    "python-wheel"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,43 @@
+{
+  "FILENAME": "libxkbcommon-1.13.3-1-riscv64.pkg.tar.zst",
+  "NAME": "libxkbcommon",
+  "BASE": "libxkbcommon",
+  "VERSION": "1.13.3-1",
+  "DESC": "Keymap handling library for toolkits and window systems",
+  "CSIZE": "312408",
+  "ISIZE": "993834",
+  "MD5SUM": "4549024dee80f3360b5144081032904a",
+  "SHA256SUM": "e32ae2eff0badae989ea607546e12cdf885b98b77571d653a824cca550d1b077",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxoOnAAKCRDDWOcNd+r/VFYWAQCmVOtcIIg1VBeW9KoTUSOx7xd1dx3fyT9MqG9zqvzvrAD/Wu6h+cECg18qshY2e3ocdiA877gHaHEzk9K2dMYJRgY=",
+  "URL": "https://xkbcommon.org/",
+  "LICENSE": [
+    "MIT",
+    "MIT-open-group",
+    "HPND",
+    "HPND-sell-variant",
+    "X11",
+    "LicenseRef-digital-equipment-corporation"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796869707",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "libxml2",
+    "xkeyboard-config"
+  ],
+  "PROVIDES": [
+    "libxkbcommon.so",
+    "libxkbregistry.so"
+  ],
+  "MAKEDEPENDS": [
+    "libxml2",
+    "meson",
+    "bison",
+    "wayland",
+    "wayland-protocols"
+  ],
+  "CHECKDEPENDS": [
+    "weston"
+  ],
+  "REPO": "main"
+}

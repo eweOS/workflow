@@ -1,0 +1,30 @@
+{
+  "FILENAME": "ca-certificates-mozilla-3.135-1-riscv64.pkg.tar.zst",
+  "NAME": "ca-certificates-mozilla",
+  "BASE": "nss",
+  "VERSION": "3.135-1",
+  "DESC": "Mozilla's set of trusted CA certificates",
+  "CSIZE": "417014",
+  "ISIZE": "1042761",
+  "MD5SUM": "3cc4d5bfef3314f3a304774d4b32bdc2",
+  "SHA256SUM": "1d04abc2fb8af50e5c8794d183a1562cabfcc844e65b5cfb15477c635ae5bd75",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydoHwAKCRDDWOcNd+r/VB27AP4kHHNHopnljBdeqQZgjEiiTJMG5Z6lG/iPKEh3DX1gpAD8CQNNLyXb9XQ4RHX6NUShc1WPXdResojXGopXRy7Xtw4=",
+  "URL": "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS",
+  "LICENSE": [
+    "MPL-2.0"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797744653",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "ca-certificates-utils>=20181109-3"
+  ],
+  "MAKEDEPENDS": [
+    "linux-headers",
+    "perl",
+    "python",
+    "gyp",
+    "git"
+  ],
+  "REPO": "main"
+}

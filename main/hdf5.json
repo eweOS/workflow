@@ -1,0 +1,36 @@
+{
+  "FILENAME": "hdf5-2.3.0-1-riscv64.pkg.tar.zst",
+  "NAME": "hdf5",
+  "BASE": "hdf5",
+  "VERSION": "2.3.0-1",
+  "DESC": "HDF5 scientific data model implementation",
+  "CSIZE": "2649743",
+  "ISIZE": "7363211",
+  "MD5SUM": "00b782317bdcfa88192756aad7285bc1",
+  "SHA256SUM": "7b701a1e1956a202ffd5ec1b22e03bbb103fa0bfde3c9c03d72c9d8d1c241206",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqbNwAKCRDDWOcNd+r/VA23AP44aryoggU5EpyOjwDTgg799PFeaePJpXIjk5BGJDDepwEAoVaSMvY49P3grKZRNaqr4y3dhZOKceYffX3qOTTIjgM=",
+  "URL": "https://www.hdfgroup.org/solutions/hdf5/",
+  "LICENSE": [
+    "BSD-3-Clause"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797952625",
+  "PACKAGER": "visionfive2-3 <abuild@visionfive2-3>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libhdf5.so",
+    "libhdf5_hl_f90cstub.so",
+    "libhdf5_f90cstub.so",
+    "libhdf5_hl_fortran.so",
+    "libhdf5_fortran.so",
+    "libhdf5_tools.so"
+  ],
+  "MAKEDEPENDS": [
+    "cmake",
+    "perl",
+    "flang"
+  ],
+  "REPO": "main"
+}

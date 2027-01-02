@@ -1,0 +1,39 @@
+{
+  "FILENAME": "wireplumber-0.5.21-1-riscv64.pkg.tar.zst",
+  "NAME": "wireplumber",
+  "BASE": "wireplumber",
+  "VERSION": "0.5.21-1",
+  "DESC": "Session / policy manager implementation for PipeWire",
+  "CSIZE": "338149",
+  "ISIZE": "1192261",
+  "MD5SUM": "112bccc61fbea9004b1936a83168e33b",
+  "SHA256SUM": "3be149e21ee78faab546e878965a59fc75bd1fbd22c87c236512ae2b19ad75ef",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqAfgAKCRDDWOcNd+r/VDw/AQDpkCXcJg+o3VIUBwCRvDWMmbidojrfZXcA1dETpcz0bQD+LUWl1cD7UYYWp11YOnbMcdSajuOAaGe9NlVorD9rGgc=",
+  "URL": "https://pipewire.pages.freedesktop.org/wireplumber/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797947469",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "libwireplumber=0.5.21-1",
+    "lua54",
+    "pipewire"
+  ],
+  "PROVIDES": [
+    "pipewire-session-manager"
+  ],
+  "MAKEDEPENDS": [
+    "git",
+    "lua54",
+    "meson",
+    "pipewire",
+    "glib",
+    "python-packaging"
+  ],
+  "CHECKDEPENDS": [
+    "pipewire"
+  ],
+  "REPO": "main"
+}

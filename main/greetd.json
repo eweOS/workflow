@@ -1,0 +1,31 @@
+{
+  "FILENAME": "greetd-0.10.3-9-riscv64.pkg.tar.zst",
+  "NAME": "greetd",
+  "BASE": "greetd",
+  "VERSION": "0.10.3-9",
+  "DESC": "Generic greeter daemon",
+  "CSIZE": "327843",
+  "ISIZE": "605703",
+  "MD5SUM": "5e4ae380be11f4ed45e4ba63e91893ee",
+  "SHA256SUM": "a5970bf8a0747450994acd6e2222f02a4702a1ea5947949f8160a7466fa42cd2",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayddJQAKCRDDWOcNd+r/VI2mAQCDvXlnGtKS9Ne9FNtJTRPBUo4Kh7ifhZ0mNu8jxwjuVgEAxvO9Ay1RUCiPQTM9Jfp38CTtHkeyVVKqogMdgQQpvgQ=",
+  "URL": "https://git.sr.ht/~kennylevinsen/greetd",
+  "LICENSE": [
+    "GPL-3.0-only"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797741722",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "greetd-agreety",
+    "pam"
+  ],
+  "OPTDEPENDS": [
+    "turnstile: user service and session manager support"
+  ],
+  "MAKEDEPENDS": [
+    "rust",
+    "pam"
+  ],
+  "REPO": "main"
+}

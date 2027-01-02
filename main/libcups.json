@@ -1,0 +1,33 @@
+{
+  "FILENAME": "libcups-2.4.21-1-riscv64.pkg.tar.zst",
+  "NAME": "libcups",
+  "BASE": "cups",
+  "VERSION": "2.4.21-1",
+  "DESC": "OpenPrinting CUPS - client libraries and headers",
+  "CSIZE": "295001",
+  "ISIZE": "685577",
+  "MD5SUM": "dc8e7522a9f391e8d408fc7bd7edb4f8",
+  "SHA256SUM": "41b35a0fe7c23ee304e545e2c7b23b00e7ca018c051d2809d9f94f6517988c3f",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxi0ZAAKCRDDWOcNd+r/VGNIAP4z2TRzhVHTMejZlonCvmRYySrVhODmi9Pvl5b8OX0reAD8DTUBRrnAjv0rWklMzZuY/fsOL6zmxvVq7FXdh2m8ngU=",
+  "URL": "https://openprinting.github.io/cups/",
+  "LICENSE": [
+    "Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1796781047",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "openssl",
+    "zlib",
+    "sh",
+    "libpaper"
+  ],
+  "MAKEDEPENDS": [
+    "acl",
+    "pam",
+    "libusb",
+    "libpaper",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

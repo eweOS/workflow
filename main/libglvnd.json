@@ -1,0 +1,35 @@
+{
+  "FILENAME": "libglvnd-1.7.1-1-riscv64.pkg.tar.zst",
+  "NAME": "libglvnd",
+  "BASE": "libglvnd",
+  "VERSION": "1.7.1-1",
+  "DESC": "The GL Vendor-Neutral Dispatch library",
+  "CSIZE": "488736",
+  "ISIZE": "3613899",
+  "MD5SUM": "971e7e3d077065393b2429477f6e9146",
+  "SHA256SUM": "bab5f597b8680a9f393969fd18b96e53aa3331de78c2e718c3f37d9eb4612626",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayagngAKCRDDWOcNd+r/VD/XAQCM/ZLYMXnFVeaNlYbPtc9WaLB5G2hIf1mI+5kopfAYTQD+Kvp0DxTCBoUPdn/kReXlWdK6oG41ywVYDcfe3HKhtwM=",
+  "URL": "https://gitlab.freedesktop.org/glvnd/libglvnd",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797693608",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "musl"
+  ],
+  "PROVIDES": [
+    "libgl",
+    "libegl",
+    "libgles"
+  ],
+  "OPTDEPENDS": [
+    "mesa: An open-source implementation of graphics and computation APIs"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "meson"
+  ],
+  "REPO": "main"
+}

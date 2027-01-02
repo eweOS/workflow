@@ -1,0 +1,38 @@
+{
+  "FILENAME": "dbus-1.16.6-3-riscv64.pkg.tar.zst",
+  "NAME": "dbus",
+  "BASE": "dbus",
+  "VERSION": "1.16.6-3",
+  "DESC": "Freedesktop.org message bus system",
+  "CSIZE": "533520",
+  "ISIZE": "1420771",
+  "MD5SUM": "76e02eeead85e67cf6c5831eec10f14e",
+  "SHA256SUM": "4d4c0eba84e726683eb80885e23a99d1715fc59c58ded9234999567cc057131c",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayqaTQAKCRDDWOcNd+r/VN5xAQCzYeiXPf9ycjPnelbc/rKcRNj9CdyL6Chlkng4ju3w7wEAzEJfiWTfP+1sfuYr2qWnVssl9ZQphLmk9vM2m0HgbAk=",
+  "URL": "https://wiki.freedesktop.org/www/Software/dbus/",
+  "LICENSE": [
+    "GPL-2.0-or-later",
+    "custom"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797954097",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "musl",
+    "expat",
+    "glib"
+  ],
+  "PROVIDES": [
+    "libdbus",
+    "libdbus-1.so"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "linux-headers",
+    "meson",
+    "ninja",
+    "libxslt",
+    "docbook-xsl"
+  ],
+  "REPO": "main"
+}

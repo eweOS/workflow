@@ -1,0 +1,37 @@
+{
+  "FILENAME": "python-docutils-0.23.2-1-any.pkg.tar.zst",
+  "NAME": "python-docutils",
+  "BASE": "python-docutils",
+  "VERSION": "0.23.2-1",
+  "DESC": "An open-source text processing system for processing plaintext documentation into useful formats",
+  "CSIZE": "1262849",
+  "ISIZE": "6360436",
+  "MD5SUM": "77fb88f435699ce1500b90ea36166d7f",
+  "SHA256SUM": "873608999821a73fc6a4ceabe81c6ae08ea48f98ed36ae9e1670127db6a026e0",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayacyAAKCRDDWOcNd+r/VKUPAP4i8OLx+JaAh4Hi/jxyu0pOwwmHysCiv0XV0htvDoVNRAD/ZcGkYnI9tNeTVyuM9URGXRvp9rHPVQkpl8clsiSbZAY=",
+  "URL": "https://docutils.sourceforge.io/",
+  "LICENSE": [
+    "LicenseRef-Public-Domain",
+    "BSD-2-Clause"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1797692676",
+  "PACKAGER": "muffin <abuild@muffin>",
+  "DEPENDS": [
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "python-pygments: for syntax highlighting",
+    "python-typing_extensions: for type checking"
+  ],
+  "MAKEDEPENDS": [
+    "python-build",
+    "python-installer",
+    "python-setuptools",
+    "python-flit-core"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest"
+  ],
+  "REPO": "main"
+}

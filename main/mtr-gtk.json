@@ -1,0 +1,37 @@
+{
+  "FILENAME": "mtr-gtk-0.97-1-riscv64.pkg.tar.zst",
+  "NAME": "mtr-gtk",
+  "BASE": "mtr",
+  "VERSION": "0.97-1",
+  "DESC": "Combines the functionality of traceroute and ping into one tool",
+  "CSIZE": "77551",
+  "ISIZE": "153752",
+  "MD5SUM": "489169ce6a0c3461abe192fc8ace776a",
+  "SHA256SUM": "819f5de41e5dbd0ade5a20271f3ced45eb8096a67231d558cf770a74eaebf7a3",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayYFrAAKCRDDWOcNd+r/VIcgAQDNJK2OwFQFxRAXNdBvhN18VQCoRGmzwXJZiWHAJGW5kgD/b0+xAwmw+QaLKwYJVtQ5NpFkc3y9qsKzPcOhrhxaKwU=",
+  "URL": "https://www.bitwizard.nl/mtr/",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797653934",
+  "PACKAGER": "visionfive2-3 <abuild@visionfive2-3>",
+  "DEPENDS": [
+    "musl",
+    "jansson",
+    "ncurses",
+    "libcap",
+    "gtk3"
+  ],
+  "CONFLICTS": [
+    "mtr"
+  ],
+  "PROVIDES": [
+    "mtr"
+  ],
+  "MAKEDEPENDS": [
+    "gtk3",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

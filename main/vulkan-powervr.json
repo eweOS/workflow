@@ -1,0 +1,61 @@
+{
+  "FILENAME": "vulkan-powervr-26.3.2-1-riscv64.pkg.tar.zst",
+  "NAME": "vulkan-powervr",
+  "BASE": "mesa",
+  "VERSION": "26.3.2-1",
+  "DESC": "Open-source Vulkan driver for PowerVR GPUs",
+  "CSIZE": "1643848",
+  "ISIZE": "10842208",
+  "MD5SUM": "d5b968debb49b48b1a99d51d5b2c5d3e",
+  "SHA256SUM": "7301aa7f24cf2f9111125d2490846f61ffe85536cf3852ff4852a4871095ca78",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaynyDAAKCRDDWOcNd+r/VEnbAQDGHL8yy1ckl+Xw8DE8LuGaQKjdL6c5ub7UAiK7HSsRbgEA55gzg9UazKChvO/qJgqbaYGIRU4n4wE9AFp2DusP5wo=",
+  "URL": "https://www.mesa3d.org/",
+  "LICENSE": [
+    "custom"
+  ],
+  "ARCH": "riscv64",
+  "BUILDDATE": "1797906926",
+  "PACKAGER": "visionfive2-1 <abuild@visionfive2-1>",
+  "DEPENDS": [
+    "expat",
+    "libdrm",
+    "llvm",
+    "vulkan-icd-loader",
+    "wayland",
+    "zlib",
+    "zstd",
+    "spirv-tools",
+    "libdisplay-info",
+    "vulkan-mesa-implicit-layers"
+  ],
+  "PROVIDES": [
+    "vulkan-driver"
+  ],
+  "OPTDEPENDS": [
+    "vulkan-mesa-layers: additional vulkan layers"
+  ],
+  "MAKEDEPENDS": [
+    "libva",
+    "glslang",
+    "meson",
+    "wayland",
+    "wayland-protocols",
+    "python-packaging",
+    "libpng",
+    "llvm-devel",
+    "linux-headers",
+    "directx-headers",
+    "libdisplay-info",
+    "libclc",
+    "rust",
+    "rust-bindgen",
+    "spirv-llvm-translator",
+    "spirv-tools",
+    "python-mako",
+    "python-pycparser",
+    "python-yaml",
+    "cbindgen",
+    "venus-protocol"
+  ],
+  "REPO": "main"
+}
