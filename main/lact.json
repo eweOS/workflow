@@ -1,0 +1,39 @@
+{
+  "FILENAME": "lact-0.10.1-1-aarch64.pkg.tar.zst",
+  "NAME": "lact",
+  "BASE": "lact",
+  "VERSION": "0.10.1-1",
+  "DESC": "Linux GPU configuration and monitoring tool",
+  "CSIZE": "4819595",
+  "ISIZE": "10823129",
+  "MD5SUM": "161cdc42db7a977fd7b9e61ed1d8e75e",
+  "SHA256SUM": "51b51dffa5d6b9abf513eb92890ac49846b45229989e145d8a7f2bbcb8f2ceee",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaygQ0gAKCRDDWOcNd+r/VI5MAP9Iz/sDLKErux3q/s41myf4spwtPlwTg1lIdrSpoE0A9AEArUH2a2tKPw/1j1DCNeXv03rJ8C97VomLH9PCj8MFrgs=",
+  "URL": "https://github.com/ilya-zlobintsev/LACT",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797787087",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl",
+    "llvm-libs",
+    "libadwaita",
+    "cairo",
+    "glib",
+    "graphene",
+    "gtk4",
+    "pango",
+    "libdisplay-info",
+    "hwdata"
+  ],
+  "MAKEDEPENDS": [
+    "rust",
+    "linux-uapi-headers"
+  ],
+  "CHECKDEPENDS": [
+    "fuse"
+  ],
+  "REPO": "main"
+}

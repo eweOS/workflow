@@ -1,0 +1,61 @@
+{
+  "FILENAME": "vulkan-asahi-26.3.2-1-aarch64.pkg.tar.zst",
+  "NAME": "vulkan-asahi",
+  "BASE": "mesa",
+  "VERSION": "26.3.2-1",
+  "DESC": "Open-source Vulkan driver for Apple GPUs",
+  "CSIZE": "2064890",
+  "ISIZE": "12752873",
+  "MD5SUM": "5e33a5c321d8247ceef767092951b43d",
+  "SHA256SUM": "0dbcaf3132564248800d4588efa46b80077bcece9fee433691d4c309a6108161",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaynh+gAKCRDDWOcNd+r/VBYIAP9B00jxp8lfv0KFoz4XEkZl4Dm0jKOx5Q23vIJ39FwafQEAsrE8rILZiPQy6YEqHVgB838tj7kV7uKORMXbVfoOrwM=",
+  "URL": "https://www.mesa3d.org/",
+  "LICENSE": [
+    "custom"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797906668",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "expat",
+    "libdrm",
+    "llvm",
+    "vulkan-icd-loader",
+    "wayland",
+    "zlib",
+    "zstd",
+    "spirv-tools",
+    "libdisplay-info",
+    "vulkan-mesa-implicit-layers"
+  ],
+  "PROVIDES": [
+    "vulkan-driver"
+  ],
+  "OPTDEPENDS": [
+    "vulkan-mesa-layers: additional vulkan layers"
+  ],
+  "MAKEDEPENDS": [
+    "libva",
+    "glslang",
+    "meson",
+    "wayland",
+    "wayland-protocols",
+    "python-packaging",
+    "libpng",
+    "llvm-devel",
+    "linux-headers",
+    "directx-headers",
+    "libdisplay-info",
+    "libclc",
+    "rust",
+    "rust-bindgen",
+    "spirv-llvm-translator",
+    "spirv-tools",
+    "python-mako",
+    "python-pycparser",
+    "python-yaml",
+    "cbindgen",
+    "venus-protocol"
+  ],
+  "REPO": "main"
+}

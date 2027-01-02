@@ -1,0 +1,45 @@
+{
+  "FILENAME": "gjs-1.90.2-1-aarch64.pkg.tar.zst",
+  "NAME": "gjs",
+  "BASE": "gjs",
+  "VERSION": "1.90.2-1",
+  "DESC": "Javascript Bindings for GNOME",
+  "CSIZE": "616304",
+  "ISIZE": "2045580",
+  "MD5SUM": "10f5cf72be263d2b0553bd58b6b0c9f1",
+  "SHA256SUM": "cb51ace2966da607c9cc140c01e9e9103bc00b88e1bba1e8c4e7d3278907c292",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCawzjygAKCRDDWOcNd+r/VGM2AP9TZZcBeHrmZcu/Gef1kT3fJrTxXOZG06xwXIuwWMD79QEAhVqlsGFnlrhUyOBBznpGClYvzw+9j1PbMTA2nSZJTgA=",
+  "URL": "https://wiki.gnome.org/Projects/Gjs",
+  "LICENSE": [
+    "LGPL-2.0-or-later"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796006940",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "cairo",
+    "dconf",
+    "glib2",
+    "gobject-introspection-runtime",
+    "js140",
+    "libffi",
+    "libgirepository",
+    "readline",
+    "libreadline.so"
+  ],
+  "PROVIDES": [
+    "libgjs.so"
+  ],
+  "MAKEDEPENDS": [
+    "dbus",
+    "git",
+    "gobject-introspection",
+    "meson"
+  ],
+  "CHECKDEPENDS": [
+    "gtk3",
+    "gtk4",
+    "weston"
+  ],
+  "REPO": "main"
+}

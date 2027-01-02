@@ -1,0 +1,44 @@
+{
+  "FILENAME": "python-mako-1.4.3-1-any.pkg.tar.zst",
+  "NAME": "python-mako",
+  "BASE": "python-mako",
+  "VERSION": "1.4.3-1",
+  "DESC": "A template library written in Python.",
+  "CSIZE": "211602",
+  "ISIZE": "1014489",
+  "MD5SUM": "aaa4d6b1eccae60274a64f002ce2a5e6",
+  "SHA256SUM": "b7e9ade8c52f36950235098ad26bbac493280132b191f5d31bcedc3d90a7fd06",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaw46ZAAKCRDDWOcNd+r/VKhCAP9sBQQwgaYcSqOCJ0cpmqo7iQdT6KB81AY6JHgW6kYXFAD+NkB3VYbGJa7otoMXS9I/Hn/hb1wwWQAgXo/aPycqWgY=",
+  "URL": "https://pypi.org/project/Mako/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "any",
+  "BUILDDATE": "1796094545",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "python",
+    "python-markupsafe"
+  ],
+  "OPTDEPENDS": [
+    "python-babel: for i18n features",
+    "python-beaker: for caching support",
+    "python-dogpile.cache: for caching support",
+    "python-pygments: for syntax highlighting"
+  ],
+  "MAKEDEPENDS": [
+    "python-wheel",
+    "python-installer",
+    "python-build",
+    "python-setuptools"
+  ],
+  "CHECKDEPENDS": [
+    "python-pytest",
+    "python-babel",
+    "python-beaker",
+    "python-dogpile.cache",
+    "python-pygments",
+    "python-pytest"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,34 @@
+{
+  "FILENAME": "python-libcap-ng-1.0-1-aarch64.pkg.tar.zst",
+  "NAME": "python-libcap-ng",
+  "BASE": "libcap-ng",
+  "VERSION": "1.0-1",
+  "DESC": "Library for programming Linux capabilities (Python bindings)",
+  "CSIZE": "28291",
+  "ISIZE": "102412",
+  "MD5SUM": "c66c7426d89e9a5f5aed6916c40dff3c",
+  "SHA256SUM": "5b1f80501b07d13a8d05abc8f2c7a5092f5d5ecac13e6a61cce49ced5fa975e6",
+  "PGPSIG": "iHQEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxI3+QAKCRDDWOcNd+r/VHp9AQC/BOUgiem6auyQmH/mBJN4pkNeSj2Mwx/vyiVaKBaWUAD4/SFh+KNZY9ls2JAuhq2SbCy0yZ7szGqoI6swd+BFDQ==",
+  "URL": "https://github.com/stevegrubb/libcap-ng",
+  "LICENSE": [
+    "GPL-2.0-or-later",
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796356075",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl",
+    "python"
+  ],
+  "PROVIDES": [
+    "libcap-ng.so",
+    "libdrop_ambient.so"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "swig",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

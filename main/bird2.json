@@ -1,0 +1,35 @@
+{
+  "FILENAME": "bird2-2.20.1-1-aarch64.pkg.tar.zst",
+  "NAME": "bird2",
+  "BASE": "bird2",
+  "VERSION": "2.20.1-1",
+  "DESC": "RIP, OSPF, BGP, MPLS, BFD, Babel routing daemon",
+  "CSIZE": "549610",
+  "ISIZE": "1291856",
+  "MD5SUM": "806bb2fcc72ff4640a560985e4aa2c81",
+  "SHA256SUM": "55bed549938a9b7a7cc1e0cdd897eeb71a4c73a059ffaf85c854db429de8ed53",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxduSAAKCRDDWOcNd+r/VAEoAP0Q8J6pURrZOzhTAqooWyp0+xZa4ZZu+HDJcLwMnh1hmQD/SoEOO3rP/JP8t4XcHgkpVxBGnWnF+hbYBQqx1vB5NA0=",
+  "URL": "https://bird.nic.cz/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1796697674",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl",
+    "readline",
+    "ncurses",
+    "libssh2"
+  ],
+  "CONFLICTS": [
+    "bird"
+  ],
+  "PROVIDES": [
+    "bird"
+  ],
+  "MAKEDEPENDS": [
+    "linux-headers"
+  ],
+  "REPO": "main"
+}

@@ -1,0 +1,37 @@
+{
+  "FILENAME": "mtr-gtk-0.97-1-aarch64.pkg.tar.zst",
+  "NAME": "mtr-gtk",
+  "BASE": "mtr",
+  "VERSION": "0.97-1",
+  "DESC": "Combines the functionality of traceroute and ping into one tool",
+  "CSIZE": "78731",
+  "ISIZE": "160600",
+  "MD5SUM": "1dd82254712a7067205ef76f22275746",
+  "SHA256SUM": "4d159da7cad568ee30dea46a26571090296af5fa016efc93af77842274a0ef9e",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayYEQwAKCRDDWOcNd+r/VMLSAQDAmXK7yY+A5Kh8tuKu9q1YZRlJ51rTtLKGaCECMuzr/gD/ebWtYgAoBhbrQfcVCpdBHP149oEOfhz4vugPysIdaAQ=",
+  "URL": "https://www.bitwizard.nl/mtr/",
+  "LICENSE": [
+    "GPL-2.0-only"
+  ],
+  "ARCH": "aarch64",
+  "BUILDDATE": "1797653622",
+  "PACKAGER": "venus <abuild@venus>",
+  "DEPENDS": [
+    "musl",
+    "jansson",
+    "ncurses",
+    "libcap",
+    "gtk3"
+  ],
+  "CONFLICTS": [
+    "mtr"
+  ],
+  "PROVIDES": [
+    "mtr"
+  ],
+  "MAKEDEPENDS": [
+    "gtk3",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}
