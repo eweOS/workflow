@@ -1,0 +1,64 @@
+{
+  "FILENAME": "mesa-26.3.2-1-x86_64.pkg.tar.zst",
+  "NAME": "mesa",
+  "BASE": "mesa",
+  "VERSION": "26.3.2-1",
+  "DESC": "An open-source implementation of the OpenGL specification",
+  "CSIZE": "11345812",
+  "ISIZE": "40493652",
+  "MD5SUM": "9844350dd4c1eee357661f19c453515b",
+  "SHA256SUM": "e7edbb029288a3de0e81fc83ec994fc59da24ca5ec9af589d078efc6cdfe2ab2",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaynhqQAKCRDDWOcNd+r/VK0RAQDTEAfg8VDt9yWokNVAa+kNooQHR6/DxMKyq6MaY+z/CAEAzJQBQbjq76XxefzGF0EO+QDUbVtkw7YuS/QH7tADRwc=",
+  "URL": "https://www.mesa3d.org/",
+  "LICENSE": [
+    "custom"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797906679",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "REPLACES": [
+    "libva-mesa-driver"
+  ],
+  "DEPENDS": [
+    "libglvnd",
+    "libelf",
+    "zstd",
+    "libdrm",
+    "llvm",
+    "spirv-tools",
+    "lm_sensors"
+  ],
+  "CONFLICTS": [
+    "libva-mesa-driver"
+  ],
+  "PROVIDES": [
+    "libva-mesa-driver",
+    "mesa-libgl",
+    "libva-driver",
+    "opengl-driver"
+  ],
+  "MAKEDEPENDS": [
+    "libva",
+    "glslang",
+    "meson",
+    "wayland",
+    "wayland-protocols",
+    "python-packaging",
+    "libpng",
+    "llvm-devel",
+    "linux-headers",
+    "directx-headers",
+    "libdisplay-info",
+    "libclc",
+    "rust",
+    "rust-bindgen",
+    "spirv-llvm-translator",
+    "spirv-tools",
+    "python-mako",
+    "python-pycparser",
+    "python-yaml",
+    "cbindgen",
+    "venus-protocol"
+  ],
+  "REPO": "main"
+}

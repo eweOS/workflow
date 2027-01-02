@@ -1,0 +1,59 @@
+{
+  "FILENAME": "weston-16.0.2-3-x86_64.pkg.tar.zst",
+  "NAME": "weston",
+  "BASE": "weston",
+  "VERSION": "16.0.2-3",
+  "DESC": "Reference implementation of a Wayland compositor",
+  "CSIZE": "1603900",
+  "ISIZE": "4962890",
+  "MD5SUM": "b21c0088cddc44ccc597ecd4e601e843",
+  "SHA256SUM": "7f637e8804d63cc1baa257297fdd11e42ea0fa99ae364550c485bdf42d08f81a",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxkr8QAKCRDDWOcNd+r/VO5mAP9IvCjG6JWv4jTqW7RrbTiXmfiMrO5ulAPAjuHp35C+IQD5AROoNW4iXcmtK6q440UcmDT2j5+Wb1/pa10/MGo2kAY=",
+  "URL": "https://wayland.freedesktop.org/",
+  "LICENSE": [
+    "MIT"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796811778",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "musl",
+    "wayland",
+    "libxkbcommon",
+    "libinput",
+    "pixman",
+    "libdrm",
+    "cairo",
+    "pango",
+    "libpng",
+    "mesa",
+    "dbus",
+    "pam",
+    "seatd",
+    "libdisplay-info",
+    "lcms2",
+    "libjpeg-turbo",
+    "libwebp"
+  ],
+  "OPTDEPENDS": [
+    "xorg-xwayland: support x11 backend",
+    "libpipewire: support pipewire backend",
+    "freerdp: support rdp backend",
+    "neatvnc: support vnc backend",
+    "vulkan-icd-loader: support vulkan renderer",
+    "lua: support lua shell"
+  ],
+  "MAKEDEPENDS": [
+    "wayland-protocols",
+    "meson",
+    "ninja",
+    "linux-headers",
+    "neatvnc",
+    "lua54",
+    "vulkan-headers",
+    "vulkan-icd-loader",
+    "libpipewire",
+    "glslang"
+  ],
+  "REPO": "main"
+}

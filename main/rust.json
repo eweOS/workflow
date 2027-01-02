@@ -1,0 +1,45 @@
+{
+  "FILENAME": "rust-1.100.0-2-x86_64.pkg.tar.zst",
+  "NAME": "rust",
+  "BASE": "rust",
+  "VERSION": "1.100.0-2",
+  "DESC": "Systems programming language focused on safety, speed and concurrency",
+  "CSIZE": "102884248",
+  "ISIZE": "309720112",
+  "MD5SUM": "f469a19c5db3cd6a93166e4999e9dddb",
+  "SHA256SUM": "9c2f8a8b0456ab9060553132803de7ef4946d3698599bce5c9835b076c7d82a8",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxMv6AAKCRDDWOcNd+r/VP97AP97/OZL+82SVRqPUfA/jbTcIU2Ex9CKGNCxp/jl0Boq2wD/Yhl0FD3gpVlvmmu8l53KV1DI8ZBYiceECtkWPD5Ubgg=",
+  "URL": "https://www.rust-lang.org/",
+  "LICENSE": [
+    "MIT OR Apache-2.0"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796417347",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "musl",
+    "llvm-libs",
+    "llvm",
+    "curl",
+    "libssh2",
+    "openssl",
+    "sqlite",
+    "libgit2"
+  ],
+  "PROVIDES": [
+    "cargo",
+    "rustfmt",
+    "rustdoc"
+  ],
+  "MAKEDEPENDS": [
+    "rust",
+    "llvm-devel",
+    "libffi",
+    "perl",
+    "python",
+    "cmake",
+    "ninja",
+    "musl-static"
+  ],
+  "REPO": "main"
+}

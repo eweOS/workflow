@@ -1,0 +1,47 @@
+{
+  "FILENAME": "prismlauncher-12.0.0-1-x86_64.pkg.tar.zst",
+  "NAME": "prismlauncher",
+  "BASE": "prismlauncher",
+  "VERSION": "12.0.0-1",
+  "DESC": "Minecraft launcher with ability to manage multiple instances.",
+  "CSIZE": "5427714",
+  "ISIZE": "14635549",
+  "MD5SUM": "1e5bb3fd6b3fca295b6fbeed0dbc6158",
+  "SHA256SUM": "ae139835ba1d807c1ab403c89b0c5224981f34b11194ce7d7c0edd15d7a1a855",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxJtFwAKCRDDWOcNd+r/VBRGAQCvB5bH8wW8RyL2lCEBddHXaoqDeLCxrSFbz3FaWKWyOwD/SkmMem5USvwVb+crou1bF+kgC8xwd7ZLDpxK4XFFXA4=",
+  "URL": "https://prismlauncher.org",
+  "LICENSE": [
+    "GPL-3.0-only AND LGPL-3.0-or-later AND LGPL-2.0-or-later AND Apache-2.0 AND MIT AND LicenseRef-Batch AND OFL-1.1"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796369490",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "java-runtime",
+    "qt6-base",
+    "qt6-svg",
+    "qt6-imageformats",
+    "qt6-networkauth",
+    "qt6-5compat",
+    "zlib",
+    "hicolor-icon-theme",
+    "tomlplusplus",
+    "cmark",
+    "qrencode"
+  ],
+  "OPTDEPENDS": [
+    "glfw: to use system GLFW libraries",
+    "openal: to use system OpenAL libraries",
+    "visualvm: Profiling support"
+  ],
+  "MAKEDEPENDS": [
+    "java-environment=25",
+    "cmake",
+    "extra-cmake-modules",
+    "git",
+    "scdoc",
+    "linux-headers",
+    "gamemode"
+  ],
+  "REPO": "main"
+}

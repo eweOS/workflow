@@ -1,0 +1,41 @@
+{
+  "FILENAME": "ncmpc-0.56-1-x86_64.pkg.tar.zst",
+  "NAME": "ncmpc",
+  "BASE": "ncmpc",
+  "VERSION": "0.56-1",
+  "DESC": "Fully featured MPD client which runs in a terminal",
+  "CSIZE": "280134",
+  "ISIZE": "798251",
+  "MD5SUM": "1160929b73c621807390bf9f4114ce6a",
+  "SHA256SUM": "57113a4956e9784195d5cea8b2e455e97881eacb705cc9b391c907e8694fe566",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayYDhgAKCRDDWOcNd+r/VBmhAP98BFYoBnblbiXb62x2QLkOP31HnvgIbqW1xzSTj2bJlgEA8sBg7mYar49I7FFGK/1xYHFeWn9lhs2e1OrjIho8iwE=",
+  "URL": "https://www.musicpd.org/clients/ncmpc/",
+  "LICENSE": [
+    "GPL-2.0-or-later"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797653438",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "pcre2",
+    "fmt",
+    "libfmt.so",
+    "libmpdclient",
+    "libmpdclient.so",
+    "ncurses",
+    "libncursesw.so"
+  ],
+  "OPTDEPENDS": [
+    "python: for lyrics scripts",
+    "python-beautifulsoup4: for lyrics scripts",
+    "python-requests: for lyrics scripts"
+  ],
+  "MAKEDEPENDS": [
+    "boost",
+    "fmt",
+    "libmpdclient",
+    "meson",
+    "ncurses"
+  ],
+  "REPO": "main"
+}

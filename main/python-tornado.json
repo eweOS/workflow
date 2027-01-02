@@ -1,0 +1,34 @@
+{
+  "FILENAME": "python-tornado-6.6.2-1-x86_64.pkg.tar.zst",
+  "NAME": "python-tornado",
+  "BASE": "python-tornado",
+  "VERSION": "6.6.2-1",
+  "DESC": "open source version of the scalable, non-blocking web server and tools",
+  "CSIZE": "1413024",
+  "ISIZE": "7270257",
+  "MD5SUM": "36fa0de096fb2a44097b7a7fee16d643",
+  "SHA256SUM": "61d8c7e4554db6f377925cdfccb58e38499bddadb931f7802697ec7e9b8c097d",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxodLQAKCRDDWOcNd+r/VP37AP4gULRkPdVkz5UTcPp/QyM5gWK/C3geZl28zPGM24dFJQD/cOC5wxd1VzJXvH6g24ulVCxgvPS8OiPiC3WPZeZxWw4=",
+  "URL": "https://www.tornadoweb.org/",
+  "LICENSE": [
+    "Apache-2.0"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796873475",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "python"
+  ],
+  "OPTDEPENDS": [
+    "python-pycurl: for tornado.curl_httpclient",
+    "python-pycares: an alternative non-blocking DNS resolver",
+    "python-twisted: for tornado.platform.twisted"
+  ],
+  "MAKEDEPENDS": [
+    "python-build",
+    "python-installer",
+    "python-setuptools",
+    "python-wheel"
+  ],
+  "REPO": "main"
+}

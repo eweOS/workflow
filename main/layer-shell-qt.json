@@ -1,0 +1,37 @@
+{
+  "FILENAME": "layer-shell-qt-6.8.4-1-x86_64.pkg.tar.zst",
+  "NAME": "layer-shell-qt",
+  "BASE": "layer-shell-qt",
+  "VERSION": "6.8.4-1",
+  "DESC": "Qt component to allow applications to make use of the Wayland wl-layer-shell protocol",
+  "GROUPS": [
+    "plasma"
+  ],
+  "CSIZE": "44182",
+  "ISIZE": "134459",
+  "MD5SUM": "30a48c6b9918f0a18fd42cb511819b2e",
+  "SHA256SUM": "850858807692d6c210e2c332dc2234228dd23e75e287c4f8b6d7b4a2e79342e9",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaybF2wAKCRDDWOcNd+r/VM6eAP97uGklZc+CXo5Gdh/kj7qIGmE6QtoB2R4FfvtyzE8/wwEA1TVHqNelTxIE2IOSu16wh1eviUJgz+sy0Fqs22Uxlgo=",
+  "URL": "https://kde.org/plasma-desktop/",
+  "LICENSE": [
+    "GPL-2.0-or-later",
+    "LGPL-2.0-or-later"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797703190",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "qt6-base",
+    "qt6-wayland",
+    "wayland"
+  ],
+  "OPTDEPENDS": [
+    "qt6-declarative: QML bindings"
+  ],
+  "MAKEDEPENDS": [
+    "extra-cmake-modules",
+    "qt6-base-devel",
+    "wayland-protocols"
+  ],
+  "REPO": "main"
+}

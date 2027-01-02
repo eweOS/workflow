@@ -1,0 +1,41 @@
+{
+  "FILENAME": "krb5-1.22.5-1-x86_64.pkg.tar.zst",
+  "NAME": "krb5",
+  "BASE": "krb5",
+  "VERSION": "1.22.5-1",
+  "DESC": "The Kerberos network authentication system",
+  "CSIZE": "1461035",
+  "ISIZE": "4154483",
+  "MD5SUM": "45523071e5d09b1a473acfc3a12fead9",
+  "SHA256SUM": "609ec43843780caeb4c0b3ba16d7c5d058eae0bf30519903d0b95b1bf07ce6b0",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCayagtgAKCRDDWOcNd+r/VEVIAP4xHEgwQWNpV8milsJK+rknJZji3xVimH2MzUF92uRn5wEA7zAfI35c7cA7AnkfsHREIjLBu9FfiPW8GKkGV5hdHAY=",
+  "URL": "https://web.mit.edu/kerberos/",
+  "LICENSE": [
+    "custom"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797693625",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "musl",
+    "libverto",
+    "e2fsprogs",
+    "openssl"
+  ],
+  "PROVIDES": [
+    "libgssapi_krb5.so",
+    "libgssrpc.so",
+    "libk5crypto.so",
+    "libkadm5clnt_mit.so",
+    "libkadm5srv_mit.so",
+    "libkdb5.so",
+    "libkdb_ldap.so",
+    "libkrad.so",
+    "libkrb5.so",
+    "libkrb5support.so"
+  ],
+  "MAKEDEPENDS": [
+    "perl"
+  ],
+  "REPO": "main"
+}

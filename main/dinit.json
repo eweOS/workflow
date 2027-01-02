@@ -1,0 +1,33 @@
+{
+  "FILENAME": "dinit-0.23.0-1-x86_64.pkg.tar.zst",
+  "NAME": "dinit",
+  "BASE": "dinit",
+  "VERSION": "0.23.0-1",
+  "DESC": "Service monitoring / 'init' system",
+  "CSIZE": "279432",
+  "ISIZE": "628608",
+  "MD5SUM": "d265aec9e79584f63ec5cccc71164413",
+  "SHA256SUM": "e8bdac4c36e3ded310679f6bdc793db96204479c8b2e8246dd190769c2b9635e",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaydZjAAKCRDDWOcNd+r/VCAlAQCMCgpBADQJaNgYImsO+IvBxSWO6zB9xtwnQvZnVmNXCwEA6Nl2fXcUofcioUooL+wJ1z5Vc4xiVqNxMxBoorONKgM=",
+  "URL": "https://github.com/davmac314/dinit",
+  "LICENSE": [
+    "Apache-2.0"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1797740984",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "busybox",
+    "musl",
+    "llvm-libs",
+    "libcap"
+  ],
+  "OPTDEPENDS": [
+    "dinit-services: dinit service files"
+  ],
+  "MAKEDEPENDS": [
+    "make",
+    "linux-uapi-headers"
+  ],
+  "REPO": "main"
+}

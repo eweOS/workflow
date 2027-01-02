@@ -1,0 +1,34 @@
+{
+  "FILENAME": "python-libcap-ng-1.0-1-x86_64.pkg.tar.zst",
+  "NAME": "python-libcap-ng",
+  "BASE": "libcap-ng",
+  "VERSION": "1.0-1",
+  "DESC": "Library for programming Linux capabilities (Python bindings)",
+  "CSIZE": "27795",
+  "ISIZE": "100484",
+  "MD5SUM": "171a7ff181537623e3eb031946579ae9",
+  "SHA256SUM": "ac7d39601f3f299a85c208687965ed81fd4f7185be0b3183537425b0c6cd12f8",
+  "PGPSIG": "iHUEABYCAB0WIQRMXo0KXwPHuyFNJ/jDWOcNd+r/VAUCaxI39wAKCRDDWOcNd+r/VJNmAP9kIwJKFfPhICTWWaevqCJxzX36sA0b3Njw0NVM5sVv1QD/d2HqhxK7lYAlmDYV9VCy1L3g2dZbQ6MbeU5dAe4LkQQ=",
+  "URL": "https://github.com/stevegrubb/libcap-ng",
+  "LICENSE": [
+    "GPL-2.0-or-later",
+    "LGPL-2.1-or-later"
+  ],
+  "ARCH": "x86_64",
+  "BUILDDATE": "1796356072",
+  "PACKAGER": "eweos-x8664-worker1 <abuild@eweos-x8664-worker1>",
+  "DEPENDS": [
+    "musl",
+    "python"
+  ],
+  "PROVIDES": [
+    "libcap-ng.so",
+    "libdrop_ambient.so"
+  ],
+  "MAKEDEPENDS": [
+    "python",
+    "swig",
+    "linux-headers"
+  ],
+  "REPO": "main"
+}
